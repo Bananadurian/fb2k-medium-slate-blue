@@ -41,26 +41,40 @@
   </p>
   <dl>
     <dt>Show frame</dt>
-    <dd>Shows or hides the popup window frame. Default: On.</dd>
+    <dd>
+      Shows or hides the popup window frame. Turning this off also turns off the
+      titlebar, close button, sizing buttons, and system-menu button. Turning on
+      any of those options that require the frame turns the frame back on.
+      Default: On.
+    </dd>
 
     <dt>Show titlebar</dt>
-    <dd>Shows or hides the popup title bar. Default: On.</dd>
+    <dd>
+      Shows or hides the popup title bar; it can be hidden while keeping the
+      frame. Turning it off also turns off the close button, sizing buttons, and
+      system-menu button. Turning it on turns the frame on. Default: On.
+    </dd>
 
     <dt>Show close button</dt>
     <dd>
-      Controls whether new popups have a close button. Turning this off also
-      turns off the system-menu button and sizing buttons. Default: On.
+      Controls whether new popups have a close button. Turning it on also turns
+      on the frame and titlebar; turning it off also turns off the system-menu
+      button and sizing buttons. Default: On.
     </dd>
 
     <dt>Show system menu button</dt>
     <dd>
       Controls whether new popups show the system-menu button in the title bar.
-      This is a default for newly created popups; it does not change the button
-      on existing panels. Default: On.
+      Turning it on also turns on the frame, titlebar, and close button. This is
+      a default for newly created popups; it does not change the button on
+      existing panels. Default: On.
     </dd>
 
     <dt>Show sizing buttons</dt>
-    <dd>Controls whether new popups have sizing buttons. Default: On.</dd>
+    <dd>
+      Controls whether new popups have sizing buttons. Turning them on also
+      turns on the frame, titlebar, and close button. Default: On.
+    </dd>
 
     <dt>Destroy on close</dt>
     <dd>
@@ -84,6 +98,14 @@
 
     <dt>Add to taskbar</dt>
     <dd>Controls whether new popup panels appear as taskbar windows. Default: Off.</dd>
+
+    <dt>Don't minimize with main</dt>
+    <dd>
+      When enabled, new popup panels remain visible even when the foobar2000
+      main window is minimized. This option automatically enables "Add to
+      taskbar" for new panels.
+      Default: Off.
+    </dd>
   </dl>
 
   <h2>Arrange minimized panels</h2>

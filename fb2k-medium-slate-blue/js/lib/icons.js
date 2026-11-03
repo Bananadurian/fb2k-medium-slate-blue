@@ -184,14 +184,14 @@ IconManager._loadBrandsRegistry = function () {
     default: "default.png",
 
     // External URLs (小写 + 下划线，规范化后唯一键名)
-    official_website: "official_website.png",
+    official_website: "house.png",
     soundcloud: "soundcloud.png",
     bandcamp: "bandcamp.png",
     instagram: "instagram.png",
-    x: "x.png",
+    x: "x-dark.png",
     tiktok: "tiktok.png",
     youtube: "youtube.png",
-    discogs: "discogs.png",
+    discogs: "discogs-light.png",
     allmusic: "allmuisc.png",
     musicbrainz: "musicbrainz.png",
     rate_your_music: "rate_your_music.png",
@@ -199,7 +199,7 @@ IconManager._loadBrandsRegistry = function () {
     pitchfork: "pitchfork.png",
     metacritic: "metacritic.png",
     fandom: "fandom.png",
-    wikipedia: "wikipedia.png",
+    wikipedia: "wikipedia-dark.png",
     last_fm: "last_fm.png",
     wikidata: "wikidata.png",
     spotify: "spotify.png",
@@ -208,7 +208,7 @@ IconManager._loadBrandsRegistry = function () {
     deezer: "deezer.png",
     genius: "genius.png",
     qobuz: "qobuz.png",
-    tidal: "tidal.png",
+    tidal: "tidal-dark.png",
     youtube_music: "youtube_music.png",
     mora: "mora.png",
 
@@ -235,26 +235,26 @@ IconManager._loadPlayerRegistry = function () {
     replay: "rotate-ccw.png",
     replay_hover: "rotate-ccw_hover.png",
 
-    stop: "square.png",
-    stop_hover: "square_hover.png",
-    stop_after: "square_after.png",
+    stop: "circle-stop.png",
+    stop_hover: "circle-stop_hover.png",
+    stop_after: "circle-stop_after.png",
 
-    rewind: "rewind.png",
-    rewind_hover: "rewind_hover.png",
+    rewind: "circle-chevrons-left.png",
+    rewind_hover: "circle-chevrons-left_hover.png",
 
-    previous: "step-back.png",
-    previous_hover: "step-back_hover.png",
+    previous: "circle-chevron-left.png",
+    previous_hover: "circle-chevron-left_hover.png",
     play: "circle-play.png",
     play_hover: "circle-play_hover.png",
 
     pause: "circle-pause.png",
     pause_hover: "circle-pause_hover.png",
 
-    next: "step-forward.png",
-    next_hover: "step-forward_hover.png",
+    next: "circle-chevron-right.png",
+    next_hover: "circle-chevron-right_hover.png",
 
-    forward: "fast-forward.png",
-    forward_hover: "fast-forward_hover.png",
+    forward: "circle-chevrons-right.png",
+    forward_hover: "circle-chevrons-right_hover.png",
 
     order_default: "circle-question-mark.png",
     order_default_hover: "circle-question-mark_hover.png",
@@ -311,8 +311,8 @@ IconManager._loadUIRegistry = function () {
     vol_hover: "volume-2_hover.png",
     mute: "volume-x.png",
     mute_hover: "volume-x_hover.png",
-    menu: "ellipsis-vertical.png",
-    menu_hover: "ellipsis-vertical_hover.png",
+    menu: "circle-ellipsis.png",
+    menu_hover: "circle-ellipsis_hover.png",
 
     // track_info.js
     star_off: "star_off.png",

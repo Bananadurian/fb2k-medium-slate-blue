@@ -35,25 +35,37 @@
     <dd>Sets the popup window title.</dd>
 
     <dt>Show frame</dt>
-    <dd>Shows or hides the window frame.</dd>
+    <dd>
+      Shows or hides the window frame. Hiding the frame also turns off the
+      titlebar, close button, sizing buttons, and system-menu button. Turning on
+      any of those options that require the frame turns the frame back on.
+    </dd>
 
     <dt>Show titlebar</dt>
-    <dd>Shows or hides the title bar.</dd>
+    <dd>
+      Shows or hides the title bar. It can be hidden while keeping the frame;
+      hiding it also turns off the close button, sizing buttons, and system-menu
+      button. Showing the titlebar turns the frame on.
+    </dd>
 
     <dt>Show close button</dt>
     <dd>
-      Controls the close button. When disabled, the system-menu and sizing-button
-      options are also disabled.
+      Controls the close button. Showing it turns on the frame and titlebar.
+      Hiding it also turns off the system-menu and sizing buttons.
     </dd>
 
     <dt>Show sizing buttons</dt>
-    <dd>Controls the sizing buttons in the window frame.</dd>
+    <dd>
+      Controls the sizing buttons in the window frame. Showing them turns on the
+      frame, titlebar, and close button.
+    </dd>
 
     <dt>Show system menu button</dt>
     <dd>
-      Controls the system-menu button in the title bar. When changed on a
-      visible panel, the panel is briefly hidden and shown again so the change
-      takes effect immediately. This causes a visible flicker.
+      Controls the system-menu button in the title bar. Showing it turns on the
+      frame, titlebar, and close button. When changed on a visible panel, the
+      panel is briefly hidden and shown again so the change takes effect
+      immediately. This causes a visible flicker.
     </dd>
 
     <dt>Destroy on close</dt>
@@ -67,6 +79,17 @@
 
     <dt>Add to taskbar</dt>
     <dd>Controls whether the popup is shown as a taskbar window.</dd>
+
+    <dt>Don't minimize with main</dt>
+    <dd>
+      When enabled, this popup remains visible even when the foobar2000 main
+      window is minimized. When changed on a visible panel, the window is
+      briefly hidden and shown again so the change takes effect immediately.
+      This causes a visible flicker. Enabling this option automatically enables
+      "Add to taskbar". The popup is independent of the main window: for
+      example, clicking the foobar2000 taskbar button does not bring this popup
+      to the foreground along with the main window.
+    </dd>
 
     <dt>Left, Top, Width, Height</dt>
     <dd>

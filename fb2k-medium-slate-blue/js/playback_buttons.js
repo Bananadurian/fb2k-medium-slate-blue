@@ -33,7 +33,7 @@ let tooltip = _createDefaultTooltip();
 
 const BTN_LAYOUT = {
   itemGap: _scale(10),
-  sizes: { S: _scale(18), L: _scale(27) },
+  sizes: { S: _scale(18), L: _scale(18) },
   items: [
     {
       key: "replay",

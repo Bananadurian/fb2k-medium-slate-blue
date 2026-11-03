@@ -36,12 +36,6 @@ const BTN_LAYOUT = {
   itemGap: _scale(6),
   items: [
     // 布局顺序: 右→左
-    {
-      key: "menu",
-      img: "menu",
-      func: (x, y) => showMainMenu(x, y),
-      tipText: I18N.t("control_buttons.menu"),
-    },
     { key: "volumeBar", type: "volume", w: _scale(60) },
     {
       key: "volumeBtn",
@@ -84,6 +78,12 @@ const BTN_LAYOUT = {
       img: "recent",
       func: () => runCustomQuery("recent"),
       tipText: I18N.t("control_buttons.recent"),
+    },
+    {
+      key: "menu",
+      img: "menu",
+      func: (x, y) => showMainMenu(x, y),
+      tipText: I18N.t("control_buttons.menu"),
     },
   ],
 };

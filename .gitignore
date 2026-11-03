@@ -63,6 +63,9 @@ config.sqlite.bad
 # sanitize 备份文件
 /config.sqlite.bak
 
+# CUI Toolbar 自定义button icon后导出配置（embed image），再导入的时候自动生成的图片
+images/
+
 # Python byte-compiled cache
 __pycache__/
 
