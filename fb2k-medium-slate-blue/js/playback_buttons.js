@@ -31,10 +31,21 @@ let tooltip = _createDefaultTooltip();
 // 2. 资源定义
 // ============================================================================
 
+// TitleFormat 定义
+const lovedTf = fb.TitleFormat("%loved%");
+let playing_track_metadb = fb.IsPlaying ? fb.GetNowPlaying() : null;
+
 const BTN_LAYOUT = {
   itemGap: _scale(10),
   sizes: { S: _scale(18), L: _scale(18) },
   items: [
+    {
+      key: "love",
+      size: "S",
+      img: "love_off",
+      func: () => fb.RunContextCommand("Last.fm/Love"),
+      tipText: I18N.t("playback_buttons.love_on"),
+    },
     {
       key: "replay",
       size: "S",
@@ -222,11 +233,46 @@ function syncOrderState() {
   );
 }
 
+/**
+ * 同步 喜欢 按钮图标与提示文字
+ * 依赖foo_scrobble组件，
+ * 支持love标记(目前自定义存储标签是 loved，没有写入音频文件)，字段（默认 %lfm_love%/ loved）：
+ * 被喜爱时为 1，被厌恶时为 -1，否则为空。
+ * @param {FbMetadbHandle} metadb
+ */
+function syncLoveState() {
+  if (!playing_track_metadb) return null;
+  const loved = lovedTf.EvalWithMetadb(playing_track_metadb);
+  // console.log("==================loved");
+  // console.log(loved);
+  // Button.updateState(imgNormal, imgHover, tipText, func, imgActivate)
+  let imgNormal, imgHover, tipText, func;
+  if (!loved) {
+    imgNormal = iconMgr.get("player", "love_off");
+    imgHover = iconMgr.get("player", "love_on");
+    tipText = I18N.t("playback_buttons.love_on");
+    func = () => fb.RunContextCommand("Last.fm/Love");
+  } else if (loved==="1") {
+    imgNormal = iconMgr.get("player", "love_on");
+    imgHover = iconMgr.get("player", "love_off");
+    tipText = I18N.t("playback_buttons.love_off");
+    func = () => fb.RunContextCommand("Last.fm/Unlove");
+  } else if (loved==="-1") {
+    imgNormal = iconMgr.get("player", "hate");
+    imgHover = iconMgr.get("player", "love_off");
+    tipText = I18N.t("playback_buttons.hate_off");
+    func = () => fb.RunContextCommand("Last.fm/Unlove");
+  };
+
+  buttons.love.updateState(imgNormal, imgHover, tipText, func);
+}
+
 /** 同步所有按钮外观状态（播放/停止/模式） */
 function syncButtonStates() {
   syncPlayPauseState();
   syncStopState();
   syncOrderState();
+  syncLoveState();
 }
 
 /** 循环切换播放模式 (Default → Repeat → Shuffle)，跳过随机模式 */
@@ -443,11 +489,19 @@ function scheduleTransparentTrackRepaintFallback() {
 function on_playback_starting() {
   syncPlayPauseState();
 }
-/** @returns {void} */
-function on_playback_new_track() {
+
+/**
+ *
+ * @param {FbMetadbHandle} metadb
+ * @returns {void}
+ */
+function on_playback_new_track(metadb) {
+  playing_track_metadb = metadb;
   syncPlayPauseState();
+  syncLoveState();
   scheduleTransparentTrackRepaintFallback();
 }
+
 /**
  * @param {number} reason
  * @returns {void}
@@ -462,6 +516,11 @@ function on_playback_stop(reason) {
 function on_playback_pause() {
   syncPlayPauseState();
 }
+
+function on_metadb_changed(handle_list, fromhook) {
+  syncLoveState();
+};
+
 /** @returns {void} */
 function on_playback_order_changed() {
   syncOrderState();

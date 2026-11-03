@@ -267,6 +267,10 @@ IconManager._loadPlayerRegistry = function () {
 
     random: "dices.png",
     random_hover: "dices_hover.png",
+
+    love_on: "heart_on.png",
+    love_off: "heart_off.png",
+    hate: "heart-crack.png"
   };
   IconManager._PLAYER_LOADED = true;
 };
