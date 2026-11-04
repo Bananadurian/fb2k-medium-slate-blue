@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<layout
+    xmlns="https://github.com/ESLyric/layout"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://github.com/ESLyric/layout ./Layout.xsd"
+>
+    <panel
+        name="h1_vinyl1-tonearm_window-light"
+        layout="stack"
+        orientation="horizontal"
+        features="1"
+    >
+        <props
+            id="label-text-style-title"
+            font-size="32"
+            bold="true"
+            text-color="#2b2c34"
+            highlight-color="#7575f3"
+        />
+        <props
+            id="label-text-style-normal"
+            font-size="20"
+            bold="false"
+            text-color="rgba(43, 44, 52, 0.6)"
+            highlight-color="#7575f3"
+        />
+
+        <container
+            width="40%"
+            height="100%"
+            name="left-container"
+            layout="stack"
+            orientation="vertical"
+            margin="2%,8%,0,0"
+            anchor="center"
+        >
+            <!-- 优化：将 width="auto" 改为 "100%" 以贴�?Stack 列，并删除无效的 anchor="top" -->
+            <container
+                name="top-container"
+                width="100%"
+                height="65%"
+                margin="0,2%,0,2%"
+                layout="free"
+            >
+                <!-- 核心优化：新增一�?aspect-ratio="1.8" 的容器，将黑胶与唱臂共同包裹！\r
+                         这能彻底防止在极端拉伸窗口时，唱臂和黑胶因为比例不同而产�?X/Y 轴的相对位移脱节�? -->
+                <container
+                    name="vinyl-group"
+                    width="auto"
+                    height="100%"
+                    aspect-ratio="1.8"
+                    anchor="vfill"
+                    layout="free"
+                >
+                    <!-- 黑胶外轮�? -->
+                    <image
+                        width="auto"
+                        height="100%"
+                        aspect-ratio="1.0"
+                        background="imgs/mask/vinyl_outside1.png"
+                    />
+                    <!-- 黑胶内部 -->
+                    <!-- 优化：将 rotate="true" 修正为标�?ESLyric 布尔语法 rotate="1"，精简 margin="0" -->
+                    <albumart
+                        width="auto"
+                        height="46%"
+                        margin="0"
+                        aspect-ratio="1.0"
+                        album-art="disc"
+                        follow-background="1"
+                        use-stub="true"
+                        stub="imgs/mask/default.png"
+                        fitness="fill"
+                        shadow="1"
+                        shadow-color="rgba(0, 0, 0, 0.6)"
+                        shadow-intensity="2"
+                        mask="imgs/mask/vinyl_inside2-2.png"
+                        rotate="1"
+                        rotate-speed="0.5"
+                    />
+                    <!-- 唱臂 -->
+                    <!-- 优化：删除了冗余�?visibility="1"�?
+                             注意：由于现在处于绝对长方形坐标系中，您可能需要微调此处的 margin 百分比，以达到最完美的物理衔接点 -->
+                    <button
+                        width="auto"
+                        height="70%"
+                        anchor="top"
+                        aspect-ratio="0.6"
+                        margin="43%,0,0,0"
+                        background="$if($or($not(%isplaying%), %ispaused%),imgs/mask/tonearm2_pause.png,imgs/mask/tonearm2_play.png)"
+                    />
+                </container>
+            </container>
+
+                   <!-- 优化：bottom-container 删除冗余且冲突的 anchor="vfill" (已有 height="*" 控制空间) -->
+                   <container
+                name="bottom-container"
+                layout="stack"
+                orientation="vertical"
+                width="100%"
+                height="100%"
+                margin="0,0,0,0"
+                justify="start"
+            >
+                       <!-- 优化：song-info-panel 删除�?Stack 中冗余的 anchor="top" -->
+                       <container
+                    name="info-container"
+                    layout="stack"
+                    orientation="vertical"
+                    width="100%"
+                    height="20%"
+                    margin="2%,0,2%,0"
+                >
+                           <label
+                        name="title"
+                        width="100%"
+                        height="auto"
+                        margin="0,0,0,0"
+                        caption="%title%"
+                        command="cm://Properties"
+                        text-align="center"
+                        props="label-text-style-title"
+                        loop="cycle"
+                        loop-padding="60"
+                        nowrap="1"
+                    />
+                           <label
+                        name="artist"
+                        width="100%"
+                        height="auto"
+                        margin="0,6%,0,0"
+                        caption="[%artist%]"
+                        command="mm://View/ESLyric/Panels/Fullscreen"
+                        text-align="center"
+                        props="label-text-style-normal"
+                        loop="cycle"
+                        loop-padding="60"
+                        hide-empty="1"
+                    />
+                           <label
+                        name="album"
+                        width="100%"
+                        height="auto"
+                        margin="0,6%,0,0"
+                        caption="[%album% ]$if(%date%, ©%date% )"
+                        command="mm://View/ESLyric/Panels/Fullscreen"
+                        text-align="center"
+                        props="label-text-style-normal"
+                        loop="cycle"
+                        loop-padding="60"
+                        hide-empty="1"
+                    />
+                           <!-- 已有的优化：防止跑马灯溢出时发生换行，保证滚动平�? -->
+                           <label
+                        name="genre-info"
+                        width="100%"
+                        height="auto"
+                        margin="0,6%,0,0"
+                        caption="[$meta(BPM) BPM /] [%GENRE%]"
+                        text-align="center"
+                        props="label-text-style-normal"
+                        loop="cycle"
+                        loop-padding="60"
+                        nowrap="1"
+                    />
+                       </container>
+                       <!-- 优化：删除在垂直 Stack 列中会导致逻辑计算错误的垂�?anchor="vcenter" -->
+                       <container
+                    name="button-container"
+                    layout="stack"
+                    orientation="horizontal"
+                    justify="end"
+                    width="100%"
+                    height="6%"
+                >
+                           <!-- 优化：按上一轮规则去除了�?justify="end" 相互冲突�?anchor="left" 属�? -->
+                           <button
+                        name="desktop-lyric"
+                        width="28"
+                        height="28"
+                        margin="10,0,0,0"
+                        background="imgs/icon/mic-vocal.png"
+                        command="mm://View/ESLyric/Desktop Lyric/Show"
+                        visibility="0"
+                    />
+                           <button
+                        name="floating-lyric"
+                        margin="10,0,0,0"
+                        width="28"
+                        height="28"
+                        background="imgs/icon/picture-in-picture-2.png"
+                        command="mm://View/ESLyric/Floating Lyric/Show"
+                        visibility="0"
+                    />
+                           <button
+                        name="fullscreen"
+                        margin="10,0,10,0"
+                        width="28"
+                        height="28"
+                        background="imgs/icon/minimize.png"
+                        command="mm://View/ESLyric/Panels/Fullscreen"
+                        visibility="0"
+                    />
+                       </container>
+                   </container>
+        </container>
+
+
+        <!-- 优化：使�?height="*" 完美填充?��余空白区域，并删除冗余的 anchor="fill" -->
+        <lyric
+            width="*"
+            height="100%"
+            margin="2%,2%,2%,2%"
+            text-align="center"
+            banner-text="foobar2000"
+        />
+    </panel>
+</layout>

@@ -99,7 +99,7 @@
                        height="40%"
                        margin="0,0,0,0"
                        caption="[%artist%]"
-                       command="mm://View/Popup panels/Show/SMP-艺人资料"
+                       command="mm://View/ESLyric/Panels/Fullscreen"
                        text-align="center"
                        text-color="rgba(200,200,200,0.8)"
                        highlight-color="#b7a2f6"
