@@ -25,6 +25,9 @@
             text-color="rgba(43, 44, 52, 0.6)"
             highlight-color="#7575f3"
         />
+        <!-- 全局tooltip定义-->
+        <tooltip animate="true" padding="0" native="true" />
+
 
         <!-- 优化：将 width="auto" 改为 "100%" 以贴�?Stack 列，并删除无效的 anchor="top" -->
         <container
@@ -109,7 +112,7 @@
                     height="auto"
                     margin="0"
                     caption="%title%"
-                    command="cm://Properties"
+                    command="esl://Next"
                     text-align="center"
                     props="label-text-style-title"
                     loop="cycle"

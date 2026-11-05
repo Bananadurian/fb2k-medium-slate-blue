@@ -24,6 +24,8 @@
             text-color="rgba(43, 44, 52, 0.6)"
             highlight-color="#7575f3"
         />
+        <!-- 全局tooltip定义-->
+        <tooltip animate="true" padding="0" native="true" />
 
         <container
             width="40%"
@@ -157,7 +159,7 @@
                         height="auto"
                         margin="0,0,0,0"
                         caption="%title%"
-                        command="cm://Properties"
+                        command="esl://Next"
                         text-align="center"
                         props="label-text-style-title"
                         loop="cycle"
@@ -204,44 +206,66 @@
                         nowrap="1"
                     />
                        </container>
+
+                       <seekbar
+                    width="*"
+                    height="1%"
+                    margin="10%,2%,10%,2%"
+                    track-height="4"
+                    foreground-color="#7575f3"
+                    thumb-color="#FFFFFF"
+                    thumb-width="2"
+                    thumb-height="6"
+                    thumb-radius="0"
+                    background-color="#a8a8c2"
+                    radius="4"
+                    visibility="1"
+                />
                        <!-- 优化：删除在垂直 Stack 列中会导致逻辑计算错误的垂�?anchor="vcenter" -->
                        <container
                     name="button-container"
                     layout="stack"
                     orientation="horizontal"
-                    justify="end"
+                    justify="middle"
                     width="100%"
                     height="6%"
+                    margin="0,0,0,0"
+                    visibility="1"
                 >
                            <!-- 优化：按上一轮规则去除了�?justify="end" 相互冲突�?anchor="left" 属�? -->
                            <button
-                        name="desktop-lyric"
-                        width="28"
-                        height="28"
-                        margin="10,0,0,0"
-                        background="imgs/icon/mic-vocal.png"
-                        command="mm://View/ESLyric/Desktop Lyric/Show"
-                        visibility="0"
+                        name="previous"
+                        width="64"
+                        height="64"
+                        margin="0,0,0,0"
+                        background="imgs/icon/circle-chevron-left.png"
+                        command="esl://Previous"
+                        tooltip="Previous"
+                        visibility="1"
                     />
                            <button
-                        name="floating-lyric"
+                        name="play-pause"
                         margin="10,0,0,0"
-                        width="28"
-                        height="28"
-                        background="imgs/icon/picture-in-picture-2.png"
-                        command="mm://View/ESLyric/Floating Lyric/Show"
-                        visibility="0"
+                        width="64"
+                        height="64"
+                        background="imgs/icon/$if($or($not(%isplaying%), %ispaused%),circle-play.png,circle-pause.png)"
+                        command="esl://PlayOrPause"
+                        tooltip="$if($or($not(%isplaying%), %ispaused%),Play,Pause)"
+                        visibility="1"
                     />
                            <button
-                        name="fullscreen"
-                        margin="10,0,10,0"
-                        width="28"
-                        height="28"
-                        background="imgs/icon/minimize.png"
-                        command="mm://View/ESLyric/Panels/Fullscreen"
-                        visibility="0"
+                        name="next"
+                        margin="10,0,0,0"
+                        width="64"
+                        height="64"
+                        background="imgs/icon/circle-chevron-right.png"
+                        command="esl://Next"
+                        tooltip="Next"
+                        visibility="1"
                     />
                        </container>
+
+
                    </container>
         </container>
 

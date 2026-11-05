@@ -25,6 +25,8 @@
             text-color="rgba(43, 44, 52, 0.6)"
             highlight-color="#7575f3"
         />
+        <!-- 全局tooltip定义-->
+        <tooltip animate="true" padding="0" native="true" />
 
         <!-- 优化：增加 layout="free" 声明，并清理不规范的 % 边距写法 -->
         <container
@@ -89,7 +91,7 @@
                     height="auto"
                     margin="0,0,0,0"
                     caption="%title%"
-                    command="cm://Properties"
+                    command="esl://Next"
                     text-align="center"
                     props="label-text-style-title"
                     loop="cycle"

@@ -24,6 +24,8 @@
             text-color="rgba(255, 255, 254, 0.6)"
             highlight-color="#7575f3"
         />
+        <!-- 全局tooltip定义-->
+        <tooltip animate="true" padding="0" native="true" />
 
         <container
             width="40%"
@@ -31,7 +33,7 @@
             name="left-container"
             layout="stack"
             orientation="vertical"
-            margin="2%,8%,0,0"
+            margin="8%,8%,0,0"
             anchor="center"
         >
             <container
@@ -157,7 +159,7 @@
                         height="auto"
                         margin="0,0,0,0"
                         caption="%title%"
-                        command="cm://Properties"
+                        command="esl://Next"
                         text-align="center"
                         props="label-text-style-title"
                         loop="cycle"

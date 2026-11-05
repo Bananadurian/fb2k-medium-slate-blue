@@ -137,7 +137,7 @@
                         height="auto"
                         margin="0,0,0,0"
                         caption="%title%"
-                        command="cm://Properties"
+                        command="esl://Next"
                         text-align="center"
                         text-color="#2b2c34"
                         highlight-color="#7575f3"
