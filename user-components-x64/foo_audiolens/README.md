@@ -81,7 +81,7 @@ the tolerances of the standards, typically within 0.03 LU. The track DR matches 
 
 ## License
 
-Copyright (c) 2026 Audio Lens. All rights reserved. Free of charge; the unmodified package may be passed on.
+Copyright (c) 2026 Stefan Eireiner. All rights reserved. Free of charge; the unmodified package may be passed on.
 See `LICENSE.txt`.
 
 This component uses third-party software under their own licenses — the foobar2000 SDK, pfc and libPPUI,
