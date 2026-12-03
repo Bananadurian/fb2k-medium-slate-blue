@@ -17,6 +17,71 @@
 
 > 来源：俄文主站/GitHub，翻译整理。仅收录 4.0.0+ 版本。
 
+### v4.4.4 更新时间：4天前（最新）
+@dima-lur dima-lur 发布，提交 `0e796e4`
+
+- [修复] 修复无边框模式下客户区最外层像素被系统窗口边框遮挡的问题。重做了窗口边框处理，以保留原生窗口阴影，同时不将 DWM 框架延伸到客户区。
+- [修复] 改进无标题栏模式，移除先前由系统标题栏占用的不必要空间。现在它是“真正的”无标题栏模式。
+
+### v4.4.3 更新时间：上周
+@dima-lur dima-lur 发布，提交 `34633c4`
+
+- [修复] 修复启用目录枚举时 `utils.Glob` 返回不必要的特殊目录项（“.”和“..”）的问题。
+- [修复] 修复文档导航树的自动滚动，确保从搜索结果导航时选中的 API 成员可见。
+- [更新] 将 JS 引擎更新至 SpiderMonkey 153.8.0esr。
+
+### v4.4.2 更新时间：上周
+@dima-lur dima-lur 发布，提交 `6643180`
+
+- [功能] 新增 `FbWindow.SetMaximizeButtonArea` 和 `FbWindow.ClearMaximizeButtonArea`，用于为 Windows 11 贴靠布局（Snap Layouts）定义和清除自定义最大化按钮区域。
+- [修复] 移除无边框模式下窗口最大化时不必要的 1 像素间隙。
+- [修复] 恢复无标题栏模式下的窗口动画。
+- [更新] 新增演示 `FbWindow` API 的交互式示例。
+- [更新][重大变更] 移除用于 foobar2000 窗口管理的已弃用 API。新代码应使用：
+  - `window.FoobarWindowX` → `FbWindow.X`
+  - `window.FoobarWindowY` → `FbWindow.Y`
+  - `window.FoobarWindowWidth` → `FbWindow.Width`
+  - `window.FoobarWindowHeight` → `FbWindow.Height`
+  - `window.MoveFoobarWindow` → `FbWindow.Move`
+
+### v4.4.1 更新时间：2周前
+@dima-lur dima-lur 发布，提交 `5da1e4a`
+
+- [修复] 修复无边框模式下的窗口贴靠以及最小化/还原动画。
+- [修复] 从 SpiderMonkey 153.6.0esr 开始，WebAssembly 要求符合 IEEE 754 的浮点行为。现在在 JavaScript 执行期间禁用 MXCSR 寄存器中的 FTZ 和 DAZ 标志，以满足该要求并防止崩溃。
+- [更新] 为以下对话框的“帮助”按钮新增对 `file:///*` URL 的支持：
+  - `utils.InputBox`
+  - `utils.TextBox`
+  - `utils.MessageBox`
+- [修复] 修复 `utils.TextBox` 中的多行提示处理。
+- [修复] 修复可视化 API 示例中错误的 CUI 背景颜色索引。
+- [修复] 修复受支持的可视化（Spectrum、PeakMeter 和 VUMeter）中的渐变渲染。
+- [更新] 为内置可视化渲染器新增实时 `Opacity` 属性。要测试新属性，请参阅修改后的示例 `Builtin - Interactive Showcase.js`。
+- [更新][重大变更] `utils.LoadFont` 现在成功时返回非空字体家族名称数组，失败时返回 `null`。新增对 TTC/OTC 字体集合的支持。
+- [更新] 扩展 `utils.CheckFont`，支持在 GDI 和 Direct2D 两种模式下检查字体。
+- [修复] 移除由 `WM_THEMECHANGED` 触发的不必要脚本重载。
+- [更新] 将 JS 引擎更新至 SpiderMonkey 153.7.0esr。
+
+### v4.4.0 更新时间：上个月
+@dima-lur dima-lur 发布，提交 `5311a85`
+
+- [功能] 新增可视化 API，围绕可复用音频源和渲染器构建。强烈建议查阅文档和随附示例，以正确有效地使用此 API。
+- [修复] 修复在启用无边框模式且最大化状态下重启 foobar2000 时窗口边界不正确的问题。窗口现在适合显示器工作区，而不是略微超出其边缘。
+- [修复] 将无边框模式下的调整大小命中区域缩小至感知 DPI 的 `SM_CXFRAME`/`SM_CYFRAME` 度量，排除填充边框（96 DPI 下通常为 4 px），使窗口边缘附近的控件更易访问。
+- [修复] 防止无边框模式下的边缘调整大小处理干扰正在进行的鼠标交互，例如拖动滚动条滑块。当鼠标按钮按住或鼠标捕获激活时，调整大小钩子不再拦截鼠标移动。
+- [功能] 在面板列表对话框和标题编辑模式中，新增支持以百分比输入子面板位置和尺寸。
+- [修复] 修复超出可见区域的面板滚动条不遵循当前 foobar2000 主题的问题。
+- [功能] 新增从 foobar2000 主菜单访问独立包管理器。
+- [更新] 为工具提示新增深色主题支持。
+- [功能] 新增 `window.HostWindowTitle`，这是一个只读属性，返回承载面板的最近命名容器的标题。
+- [更新] 扩展 `utils.GetCountryFlag` 识别的国家名称别名，并新增对 ISO 3166-1 alpha-3 国家代码的支持。支持的名称和代码请参阅更新后的 `countries.json`。
+- [功能] 新增 `utils.TextBox`，用于多行文本输入。
+- [功能] 新增 IME 输入支持，提供 `on_ime_start`、`on_ime_update` 和 `on_ime_end` 回调。
+- [修复] 修正播放统计初始化，以及处理用于识别曲目的标题格式表达式变更。更改此表达式现在会在下次启动时清除现有 JSplitter 播放统计。仅更新组件不会重置现有统计。
+- [修复] 防止通过 `WM_SETTINGCHANGE` 报告的环境变量变更不必要地触发全局颜色和字体刷新。这避免了在包含许多嵌套 JSplitter 面板的布局中出现严重闪烁和重复重绘，同时保持其他系统设置通知不变。
+- [更新] 将 JavaScript 引擎更新至 SpiderMonkey 153.6.0esr。
+- [更新] 将源代码编辑器引擎更新至 Scintilla 5.6.9。
+
 ### v4.3.4 [last week]
 - **[修复]** 修复了一个 GDI+ 字体失效问题，该问题影响通过 `utils.LoadFont` 加载的字体。访问 `GdiFont.Name` 可能使底层 GDI+ 字体对象失效，并导致后续 GDI+ 绘制操作（例如 `GdiGraphics.DrawString`）使 foobar2000 崩溃。
 - **[修复]** 修复了在 JavaScript 对象正在被终结时退出 foobar2000 可能发生的崩溃。COM 对象清理期间的重入窗口消息处理可能在 JavaScript 上下文已经销毁后尝试运行待处理的 JavaScript 作业。关闭生命周期和清理处理也已加固，以防止重入拆卸。

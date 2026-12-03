@@ -39,6 +39,9 @@
     </div><div class="nav-page-tree" data-nav-root="utils">
         <a class="nav-link nav-page-link active" href="utils.html">utils</a>
         <div class="nav-page-members" data-nav-members hidden></div>
+    </div><div class="nav-page-tree" data-nav-root="vis">
+        <a class="nav-link nav-page-link" href="vis.html">vis</a>
+        <div class="nav-page-members" data-nav-members hidden></div>
     </div><div class="nav-page-tree" data-nav-root="window">
         <a class="nav-link nav-page-link" href="window.html">window</a>
         <div class="nav-page-members" data-nav-members hidden></div>
@@ -195,6 +198,9 @@
     </div><div class="nav-page-tree" data-nav-root="ThemeManager">
         <a class="nav-link nav-page-link" href="ThemeManager.html">ThemeManager</a>
         <div class="nav-page-members" data-nav-members hidden></div>
+    </div><div class="nav-page-tree" data-nav-root="Visualization">
+        <a class="nav-link nav-page-link" href="Visualization.html">Visualization</a>
+        <div class="nav-page-members" data-nav-members hidden></div>
     </div><div class="nav-page-tree" data-nav-root="Worker">
         <a class="nav-link nav-page-link" href="Worker.html">Worker</a>
         <div class="nav-page-members" data-nav-members hidden></div>
@@ -219,7 +225,7 @@
     </div><div class="nav-page-tree" data-nav-root="module:Matrix">
         <a class="nav-link nav-page-link" href="module-Matrix.html">Matrix</a>
         <div class="nav-page-members" data-nav-members hidden></div>
-    </div><a class="nav-link" href="module-TitleFormatting.html">TitleFormatting</a><a class="nav-link" href="module-WebAssembly.html">WebAssembly</a></div>
+    </div><a class="nav-link" href="module-TitleFormatting.html">TitleFormatting</a><a class="nav-link" href="module-Visualizations.html">Visualizations</a><a class="nav-link" href="module-WebAssembly.html">WebAssembly</a></div>
             <div class="nav-group"><div class="nav-title">Tools</div><a class="nav-link " href="audit.html">Documentation audit</a></div>
         </nav></aside>
     <main class="content">
@@ -231,11 +237,12 @@
                 <div class="eyebrow"><span class="kind kind-namespace">namespace</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#utils">utils</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2489</div>
+            <div class="source-location">jsdoc/utils.js:46</div>
         </header>
         
         
         <div class="description"><p>Various utility functions.</p></div>
+        
         
         
         
@@ -252,12 +259,13 @@
                 <div class="eyebrow"><span class="kind kind-property">property</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#HighResolutionTimersEnabled">HighResolutionTimersEnabled</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2529</div>
+            <div class="source-location">jsdoc/utils.js:86</div>
         </header>
         <pre class="signature"><code>HighResolutionTimersEnabled: boolean</code></pre>
         
         <div class="description"><p>Allowing scripts to detect whether the high-resolution timer backend is actually active and adapt scheduling/yield strategies accordingly.</p>
-<p>The value is derived from the <b>Advanced Preferences → Performance → Use high-resolution timers</b> setting, but reports the effective runtime state, not merely the checkbox: it returns true only when the option is enabled and the current Windows version actually supports high-resolution waitable timers; otherwise it returns false.</p></div>
+<p>The value is derived from the <b>Advanced Preferences в†’ Performance в†’ Use high-resolution timers</b> setting, but reports the effective runtime state, not merely the checkbox: it returns true only when the option is enabled and the current Windows version actually supports high-resolution waitable timers; otherwise it returns false.</p></div>
+        
         
         
         
@@ -274,11 +282,12 @@
                 <div class="eyebrow"><span class="kind kind-property">property</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span><span class="flag">readonly</span></div>
                 <h2><a class="anchor" href="#Is64Bit">Is64Bit</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2539</div>
+            <div class="source-location">jsdoc/utils.js:96</div>
         </header>
         <pre class="signature"><code>Is64Bit: boolean</code></pre>
         
-        <div class="description"><p>Indicates whether the current foobar2000 process architecture is 64-bit. This does not describe the operating system architecture; use <a href="utils.html#IsOS64Bit">utils.IsOS64Bit</a> for that.</p></div>
+        <div class="description"><p>Indicates whether the current foobar2000 process architecture is 64-bit. This does not describe the operating system architecture; use <a href="utils.html#IsOS64Bit">IsOS64Bit</a> for that.</p></div>
+        
         
         
         
@@ -295,11 +304,12 @@
                 <div class="eyebrow"><span class="kind kind-property">property</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span><span class="flag">readonly</span></div>
                 <h2><a class="anchor" href="#IsOS64Bit">IsOS64Bit</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2549</div>
+            <div class="source-location">jsdoc/utils.js:106</div>
         </header>
         <pre class="signature"><code>IsOS64Bit: boolean</code></pre>
         
-        <div class="description"><p>Indicates whether the operating system architecture is 64-bit. Unlike <a href="utils.html#Is64Bit">utils.Is64Bit</a>, this value describes Windows itself and remains true when 32-bit foobar2000 runs on 64-bit Windows.</p></div>
+        <div class="description"><p>Indicates whether the operating system architecture is 64-bit. Unlike <a href="utils.html#Is64Bit">Is64Bit</a>, this value describes Windows itself and remains true when 32-bit foobar2000 runs on 64-bit Windows.</p></div>
+        
         
         
         
@@ -316,7 +326,7 @@
                 <div class="eyebrow"><span class="kind kind-property">property</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span><span class="flag">readonly</span></div>
                 <h2><a class="anchor" href="#SystemInfo">SystemInfo</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2559</div>
+            <div class="source-location">jsdoc/utils.js:116</div>
         </header>
         <pre class="signature"><code>SystemInfo: <a class="type-link" href="globals.html#SystemInfo">SystemInfo</a></code></pre>
         
@@ -338,6 +348,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
 }</code></pre>
         </section>
         
+        
     </article>
 
     <article class="api-item" id="Version" data-kind="property" data-name="version">
@@ -346,7 +357,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-property">property</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#Version">Version</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2497</div>
+            <div class="source-location">jsdoc/utils.js:54</div>
         </header>
         <pre class="signature"><code>Version: string</code></pre>
         
@@ -383,6 +394,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
 }</code></pre>
         </section>
         
+        
     </article>
 
     <article class="api-item" id="CheckComponent" data-kind="method" data-name="checkcomponent">
@@ -391,7 +403,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span><span class="flag capability main-thread" title="Available in Worker, but the host operation executes on the foobar2000 main thread.">MAIN THREAD</span></div>
                 <h2><a class="anchor" href="#CheckComponent">CheckComponent</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2577</div>
+            <div class="source-location">jsdoc/utils.js:134</div>
         </header>
         <pre class="signature"><code>CheckComponent(name, is_dll)</code></pre>
         
@@ -419,6 +431,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
             <pre class="example"><code>console.log(utils.CheckComponent(<span class="tok-string">&quot;foo_playcount&quot;</span>, <span class="tok-literal">true</span>));</code></pre>
         </section>
         
+        
     </article>
 
     <article class="api-item" id="CheckFont" data-kind="method" data-name="checkfont">
@@ -427,17 +440,17 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#CheckFont">CheckFont</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2591</div>
+            <div class="source-location">jsdoc/utils.js:148</div>
         </header>
-        <pre class="signature"><code>CheckFont(name)</code></pre>
+        <pre class="signature"><code>CheckFont(name, mode)</code></pre>
         
-        <div class="description"><p>Checks whether a font family is available to the current foobar2000 process. This includes system-installed fonts and fonts loaded with <a href="utils.html#LoadFont">utils.LoadFont</a>.<br></p></div>
+        <div class="description"><p>Checks whether a font name exists in the selected graphics backend, including fonts loaded with <a href="utils.html#LoadFont">LoadFont</a>. Uses exact, case-insensitive matching; a substituted font or partial name does not count as a match.<br> In Direct2D mode, also recognizes localized names, Win32 and typographic family names, and full font names. These aliases need not appear in <a href="utils.html#ListFonts">ListFonts</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
             <div class="table-wrap"><table class="params-table">
                 <thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead>
-                <tbody><tr><td><code>name</code></td><td><code>string</code></td><td><p>Font family name. Can be either in English or the localised name in your OS.</p></td></tr></tbody>
+                <tbody><tr><td><code>name</code></td><td><code>string</code></td><td><p>Font family or supported font name.</p></td></tr><tr><td><code>mode = 0</code><span class="mini-flag">optional</span></td><td><code>number</code></td><td><p>0 - Auto (current panel backend), 1 - GDI, 2 - Direct2D.</p></td></tr></tbody>
             </table></div>
         </section>
         
@@ -445,14 +458,21 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         <section class="member-section compact-section">
             <h3>Returns</h3>
-            <div><code>boolean</code></div>
+            <div><code>boolean</code> — <p>True if the requested name is found, false otherwise.</p></div>
         </section>
         
         <section class="member-section compact-section">
             <h3>Throws</h3>
-            <div><code><a class="type-link" href="globals.html#Error">Error</a></code> — <p>If Windows font enumeration returns inconsistent data.</p></div>
+            <div><code><a class="type-link" href="globals.html#Error">Error</a></code> — <p>If font enumeration fails or Direct2D font resources are unavailable.</p></div>
         </section>
         
+        
+        <section class="member-section">
+            <h3>Example</h3>
+            <pre class="example"><code>utils.CheckFont(<span class="tok-string">&#39;Arial&#39;</span>);    <span class="tok-comment">// Current backend.</span>
+utils.CheckFont(<span class="tok-string">&#39;Arial&#39;</span>, <span class="tok-number">1</span>); <span class="tok-comment">// GDI.</span>
+utils.CheckFont(<span class="tok-string">&#39;Arial&#39;</span>, <span class="tok-number">2</span>); <span class="tok-comment">// Direct2D.</span></code></pre>
+        </section>
         
         
     </article>
@@ -463,7 +483,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span></div>
                 <h2><a class="anchor" href="#ColourPicker">ColourPicker</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2602</div>
+            <div class="source-location">jsdoc/utils.js:168</div>
         </header>
         <pre class="signature"><code>ColourPicker(window_id, default_colour)</code></pre>
         
@@ -496,6 +516,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
     </article>
 
     <article class="api-item" id="ConvertToAscii" data-kind="method" data-name="converttoascii">
@@ -504,7 +525,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#ConvertToAscii">ConvertToAscii</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2617</div>
+            <div class="source-location">jsdoc/utils.js:183</div>
         </header>
         <pre class="signature"><code>ConvertToAscii(str)</code></pre>
         
@@ -528,6 +549,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
     </article>
 
     <article class="api-item" id="CopyFile" data-kind="method" data-name="copyfile">
@@ -536,12 +558,12 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#CopyFile">CopyFile</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2626</div>
+            <div class="source-location">jsdoc/utils.js:192</div>
         </header>
         <pre class="signature"><code>CopyFile(from, to, overwrite)</code></pre>
         
         <div class="description"><p>Copies a file.</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -561,6 +583,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
     </article>
 
     <article class="api-item" id="CopyFolder" data-kind="method" data-name="copyfolder">
@@ -569,12 +592,12 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#CopyFolder">CopyFolder</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2639</div>
+            <div class="source-location">jsdoc/utils.js:205</div>
         </header>
         <pre class="signature"><code>CopyFolder(from, to, overwrite, recur)</code></pre>
         
         <div class="description"><p>Copies a folder.</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -594,6 +617,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
     </article>
 
     <article class="api-item" id="CRC32" data-kind="method" data-name="crc32">
@@ -602,7 +626,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#CRC32">CRC32</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2664</div>
+            <div class="source-location">jsdoc/utils.js:230</div>
         </header>
         <pre class="signature"><code>CRC32(str)</code></pre>
         
@@ -626,6 +650,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
     </article>
 
     <article class="api-item" id="CRC32FromFile" data-kind="method" data-name="crc32fromfile">
@@ -634,12 +659,12 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#CRC32FromFile">CRC32FromFile</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2673</div>
+            <div class="source-location">jsdoc/utils.js:239</div>
         </header>
         <pre class="signature"><code>CRC32FromFile(path)</code></pre>
         
         <div class="description"><p>Calculates CRC32 value for file content</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -659,6 +684,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
     </article>
 
     <article class="api-item" id="CreateFolder" data-kind="method" data-name="createfolder">
@@ -667,12 +693,12 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#CreateFolder">CreateFolder</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2653</div>
+            <div class="source-location">jsdoc/utils.js:219</div>
         </header>
         <pre class="signature"><code>CreateFolder(path)</code></pre>
         
         <div class="description"><p>Creates a folder.</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -692,6 +718,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
     </article>
 
     <article class="api-item" id="DetectCharset" data-kind="method" data-name="detectcharset">
@@ -700,13 +727,13 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#DetectCharset">DetectCharset</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2684</div>
+            <div class="source-location">jsdoc/utils.js:250</div>
         </header>
         <pre class="signature"><code>DetectCharset(path)</code></pre>
         
         <div class="description"><p>Detect the codepage of the file.<br> Note: detection algorithm is probability based (unless there is a UTF BOM), i.e. even though the returned codepage is the most likely one, there's no 100% guarantee it's the correct one.</p>
 <p>Performance note: detection algorithm is quite slow, so results should be cached as much as possible.</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -726,6 +753,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
     </article>
 
     <article class="api-item" id="DownloadFileAsync" data-kind="method" data-name="downloadfileasync">
@@ -734,12 +762,12 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#DownloadFileAsync">DownloadFileAsync</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2701</div>
+            <div class="source-location">jsdoc/utils.js:267</div>
         </header>
         <pre class="signature"><code>DownloadFileAsync(url, path)</code></pre>
         
         <div class="description"><p>Downloads file from specified URL to save file path. Result of asyncronous operation can be found in callback <a href="module-Callbacks.html#on_download_file_done">on_download_file_done</a></p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -767,6 +795,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
 }</code></pre>
         </section>
         
+        
     </article>
 
     <article class="api-item" id="EditTextFile" data-kind="method" data-name="edittextfile">
@@ -775,12 +804,12 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span></div>
                 <h2><a class="anchor" href="#EditTextFile">EditTextFile</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2754</div>
+            <div class="source-location">jsdoc/utils.js:320</div>
         </header>
         <pre class="signature"><code>EditTextFile(path)</code></pre>
         
         <div class="description"><p>Edit a text file with the default text editor. <br> Default text editor can be changed via <b>Edit</b> button on the main tab of <a href="window.html#ShowConfigureV2">window.ShowConfigureV2</a>.</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -800,6 +829,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
     </article>
 
     <article class="api-item" id="FileExists" data-kind="method" data-name="fileexists">
@@ -808,11 +838,11 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#FileExists">FileExists</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2765</div>
+            <div class="source-location">jsdoc/utils.js:331</div>
         </header>
         <pre class="signature"><code>FileExists(path)</code></pre>
         
-        <div class="description"><p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+        <div class="description"><p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -832,6 +862,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
     </article>
 
     <article class="api-item" id="FilePicker" data-kind="method" data-name="filepicker">
@@ -840,12 +871,12 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span></div>
                 <h2><a class="anchor" href="#FilePicker">FilePicker</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2774</div>
+            <div class="source-location">jsdoc/utils.js:340</div>
         </header>
         <pre class="signature"><code>FilePicker(title, default_path, filter, mode, window_id)</code></pre>
         
         <div class="description"><p>Opens system file picker dialog window</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -869,6 +900,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
     </article>
 
     <article class="api-item" id="FileTest" data-kind="method" data-name="filetest">
@@ -877,12 +909,12 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span><span class="flag deprecated">deprecated</span></div>
                 <h2><a class="anchor" href="#FileTest">FileTest</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2789</div>
+            <div class="source-location">jsdoc/utils.js:355</div>
         </header>
         <pre class="signature"><code>FileTest(path, mode)</code></pre>
         <div class="notice notice-deprecated"><b>Deprecated.</b></div>
-        <div class="description"><p>Various utility functions for working with file.<br> <br> Deprecated: use <a href="utils.html#DetectCharset">utils.DetectCharset</a>, <a href="utils.html#FileExists">utils.FileExists</a>, <a href="utils.html#GetFileSize">utils.GetFileSize</a>, <a href="utils.html#IsDirectory">utils.IsDirectory</a>, <a href="utils.html#IsFile">utils.IsFile</a> and <a href="utils.html#SplitFilePath">utils.SplitFilePath</a> instead.</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>. This applies only to modes that access the filesystem; <b>split</b> only splits the supplied path string.</p></div>
+        <div class="description"><p>Various utility functions for working with file.<br> <br> Deprecated: use <a href="utils.html#DetectCharset">DetectCharset</a>, <a href="utils.html#FileExists">FileExists</a>, <a href="utils.html#GetFileSize">GetFileSize</a>, <a href="utils.html#IsDirectory">IsDirectory</a>, <a href="utils.html#IsFile">IsFile</a> and <a href="utils.html#SplitFilePath">SplitFilePath</a> instead.</p>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>. This applies only to modes that access the filesystem; <b>split</b> only splits the supplied path string.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -913,6 +945,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
 <span class="tok-comment">// arr[2] &lt;= &quot;.txt&quot;</span></code></pre>
         </section>
         
+        
     </article>
 
     <article class="api-item" id="FolderPicker" data-kind="method" data-name="folderpicker">
@@ -921,12 +954,12 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span></div>
                 <h2><a class="anchor" href="#FolderPicker">FolderPicker</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2819</div>
+            <div class="source-location">jsdoc/utils.js:385</div>
         </header>
         <pre class="signature"><code>FolderPicker(title, default_path, window_id)</code></pre>
         
         <div class="description"><p>Opens system folder picker dialog window</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -950,6 +983,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
     </article>
 
     <article class="api-item" id="FontPicker" data-kind="method" data-name="fontpicker">
@@ -958,7 +992,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span></div>
                 <h2><a class="anchor" href="#FontPicker">FontPicker</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2832</div>
+            <div class="source-location">jsdoc/utils.js:398</div>
         </header>
         <pre class="signature"><code>FontPicker(default_font, window_id)</code></pre>
         
@@ -968,7 +1002,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
             <h3>Parameters</h3>
             <div class="table-wrap"><table class="params-table">
                 <thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead>
-                <tbody><tr><td><code>default_font = undefined</code><span class="mini-flag">optional</span></td><td><code><a class="type-link" href="GdiFont.html#GdiFont">GdiFont</a></code></td><td><p>(or D2DFont if window.DrawMode=1) If specified, it will be selected in the dialog, otherwise the default system message font will be selected</p></td></tr><tr><td><code>window_id = 0</code><span class="mini-flag">optional</span></td><td><code>number</code></td><td><p>Native window handle (HWND) to use as the dialog owner. Pass 0 to use the default foobar2000 window.</p></td></tr></tbody>
+                <tbody><tr><td><code>default_font = undefined</code><span class="mini-flag">optional</span></td><td><code><a class="type-link" href="GdiFont.html#GdiFont">GdiFont</a></code></td><td><p>(or <a href="D2DFont.html#D2DFont">D2DFont</a> if <a href="window.html#DrawMode">window.DrawMode</a>=1) If specified, it will be selected in the dialog, otherwise the default system message font will be selected</p></td></tr><tr><td><code>window_id = 0</code><span class="mini-flag">optional</span></td><td><code>number</code></td><td><p>Native window handle (HWND) to use as the dialog owner. Pass 0 to use the default foobar2000 window.</p></td></tr></tbody>
             </table></div>
         </section>
         
@@ -976,13 +1010,14 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         <section class="member-section compact-section">
             <h3>Returns</h3>
-            <div><code>?<a class="type-link" href="GdiFont.html#GdiFont">GdiFont</a></code> — <p>(or D2DFont if window.DrawMode=1) Chosen font or default_font if cancelled (if default_font is undefined returns null)</p></div>
+            <div><code>?<a class="type-link" href="GdiFont.html#GdiFont">GdiFont</a></code> — <p>(or <a href="D2DFont.html#D2DFont">D2DFont</a> if <a href="window.html#DrawMode">window.DrawMode</a>=1) Chosen font or default_font if cancelled (if default_font is undefined returns null)</p></div>
         </section>
         
         <section class="member-section compact-section">
             <h3>Throws</h3>
             <div><code><a class="type-link" href="globals.html#Error">Error</a></code> — <p>If no valid owner window is supplied and the panel host is not fully initialized, or <b>default_font</b> is not compatible with the current draw mode.</p></div>
         </section>
+        
         
         
         
@@ -998,7 +1033,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#FormatDuration">FormatDuration</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2844</div>
+            <div class="source-location">jsdoc/utils.js:410</div>
         </header>
         <pre class="signature"><code>FormatDuration(seconds)</code></pre>
         
@@ -1026,6 +1061,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
             <pre class="example"><code>console.log(utils.FormatDuration(plman.GetPlaylistItems(plman.ActivePlaylist).CalcTotalDuration())); <span class="tok-comment">// 1wk 1d 17:25:30</span></code></pre>
         </section>
         
+        
     </article>
 
     <article class="api-item" id="FormatFileSize" data-kind="method" data-name="formatfilesize">
@@ -1034,7 +1070,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#FormatFileSize">FormatFileSize</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2854</div>
+            <div class="source-location">jsdoc/utils.js:420</div>
         </header>
         <pre class="signature"><code>FormatFileSize(bytes)</code></pre>
         
@@ -1062,6 +1098,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
             <pre class="example"><code>console.log(utils.FormatFileSize(plman.GetPlaylistItems(plman.ActivePlaylist).CalcTotalSize())); <span class="tok-comment">// 7.9 GB</span></code></pre>
         </section>
         
+        
     </article>
 
     <article class="api-item" id="GetAlbumArtAsync" data-kind="method" data-name="getalbumartasync">
@@ -1070,7 +1107,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#GetAlbumArtAsync">GetAlbumArtAsync</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2864</div>
+            <div class="source-location">jsdoc/utils.js:430</div>
         </header>
         <pre class="signature"><code>GetAlbumArtAsync(window_id, handle, art_id, need_stub, only_embed, no_load)</code></pre>
         
@@ -1094,6 +1131,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
         <section class="member-section">
             <h3>Example source</h3>
             <div class="source-links"><a class="source-link" href="source-samples-basic-GetAlbumArtAsync.js.html"><span>samples/basic/GetAlbumArtAsync.js</span><small>open source</small></a></div>
@@ -1106,7 +1144,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#GetAlbumArtAsyncV2">GetAlbumArtAsyncV2</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2886</div>
+            <div class="source-location">jsdoc/utils.js:452</div>
         </header>
         <pre class="signature"><code>GetAlbumArtAsyncV2(window_id, handle, art_id, need_stub, only_embed, no_load)</code></pre>
         
@@ -1134,6 +1172,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
         <section class="member-section">
             <h3>Example source</h3>
             <div class="source-links"><a class="source-link" href="source-samples-basic-GetAlbumArtAsyncV2.js.html"><span>samples/basic/GetAlbumArtAsyncV2.js</span><small>open source</small></a></div>
@@ -1146,12 +1185,12 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#GetAlbumArtEmbedded">GetAlbumArtEmbedded</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2904</div>
+            <div class="source-location">jsdoc/utils.js:470</div>
         </header>
         <pre class="signature"><code>GetAlbumArtEmbedded(rawpath, art_id)</code></pre>
         
-        <div class="description"><p>Load embedded art image for the track.<br> <br> Performance note: consider using <a href="utils.html#GetAlbumArtAsync">utils.GetAlbumArtAsync</a> or <a href="utils.html#GetAlbumArtAsyncV2">utils.GetAlbumArtAsyncV2</a> if there are a lot of images to load.</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>. URLs and foobar2000 URI paths are passed through unchanged.</p></div>
+        <div class="description"><p>Load embedded art image for the track.<br> <br> Performance note: consider using <a href="utils.html#GetAlbumArtAsync">GetAlbumArtAsync</a> or <a href="utils.html#GetAlbumArtAsyncV2">GetAlbumArtAsyncV2</a> if there are a lot of images to load.</p>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>. URLs and foobar2000 URI paths are passed through unchanged.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -1175,6 +1214,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
             <pre class="example"><code><span class="tok-keyword">let</span> img = utils.GetAlbumArtEmbedded(fb.GetNowPlaying().RawPath, <span class="tok-number">0</span>);</code></pre>
         </section>
         
+        
     </article>
 
     <article class="api-item" id="GetAlbumArtV2" data-kind="method" data-name="getalbumartv2">
@@ -1183,11 +1223,11 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#GetAlbumArtV2">GetAlbumArtV2</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2921</div>
+            <div class="source-location">jsdoc/utils.js:487</div>
         </header>
         <pre class="signature"><code>GetAlbumArtV2(handle, art_id, need_stub)</code></pre>
         
-        <div class="description"><p>Load art image for the track.<br> <br> Performance note: consider using <a href="utils.html#GetAlbumArtAsync">utils.GetAlbumArtAsync</a> or <a href="utils.html#GetAlbumArtAsyncV2">utils.GetAlbumArtAsyncV2</a> if there are a lot of images to load.</p></div>
+        <div class="description"><p>Load art image for the track.<br> <br> Performance note: consider using <a href="utils.html#GetAlbumArtAsync">GetAlbumArtAsync</a> or <a href="utils.html#GetAlbumArtAsyncV2">GetAlbumArtAsyncV2</a> if there are a lot of images to load.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -1211,6 +1251,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
         <section class="member-section">
             <h3>Example source</h3>
             <div class="source-links"><a class="source-link" href="source-samples-basic-GetAlbumArtV2.js.html"><span>samples/basic/GetAlbumArtV2.js</span><small>open source</small></a></div>
@@ -1223,7 +1264,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span><span class="flag capability main-thread" title="Available in Worker, but the host operation executes on the foobar2000 main thread.">MAIN THREAD</span></div>
                 <h2><a class="anchor" href="#GetClipboardText">GetClipboardText</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2937</div>
+            <div class="source-location">jsdoc/utils.js:503</div>
         </header>
         <pre class="signature"><code>GetClipboardText()</code></pre>
         
@@ -1240,6 +1281,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
     </article>
 
     <article class="api-item" id="GetCountryFlag" data-kind="method" data-name="getcountryflag">
@@ -1248,7 +1290,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#GetCountryFlag">GetCountryFlag</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2944</div>
+            <div class="source-location">jsdoc/utils.js:510</div>
         </header>
         <pre class="signature"><code>GetCountryFlag(country_or_code)</code></pre>
         
@@ -1258,7 +1300,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
             <h3>Parameters</h3>
             <div class="table-wrap"><table class="params-table">
                 <thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead>
-                <tbody><tr><td><code>country_or_code</code></td><td><code>string</code></td><td><p>Case is not important. You can supply the code or full name. A few examples (full list see in the EXAMPLE file):<br> "by" "Belarus"<br> "gb" "United Kingdom"<br> "cn" "China"<br></p></td></tr></tbody>
+                <tbody><tr><td><code>country_or_code</code></td><td><code>string</code></td><td><p>Case is not important. You can supply an ISO alpha-2 code, an ISO alpha-3 code, a full name or a supported alias. A few examples (full list see in the EXAMPLE file):<br> "by" "BLR" "Belarus"<br> "gb" "GBR" "United Kingdom"<br> "kp" "PRK" "North Korea"<br></p></td></tr></tbody>
             </table></div>
         </section>
         
@@ -1268,6 +1310,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
             <h3>Returns</h3>
             <div><code>string</code> — <p>Country string code</p></div>
         </section>
+        
         
         
         
@@ -1284,12 +1327,12 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#GetDriveInfo">GetDriveInfo</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2957</div>
+            <div class="source-location">jsdoc/utils.js:523</div>
         </header>
         <pre class="signature"><code>GetDriveInfo(path)</code></pre>
         
-        <div class="description"><p>Returns information about a logical drive or volume containing the supplied path.<br> The method also works with drive roots returned by <a href="utils.html#GetDrives">utils.GetDrives</a>.<br> Unready removable/CD drives still return an object with <b>IsReady == false</b> when the drive itself exists.</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+        <div class="description"><p>Returns information about a logical drive or volume containing the supplied path.<br> The method also works with drive roots returned by <a href="utils.html#GetDrives">GetDrives</a>.<br> Unready removable/CD drives still return an object with <b>IsReady == false</b> when the drive itself exists.</p>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -1309,6 +1352,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
         <section class="member-section">
             <h3>Example source</h3>
             <div class="source-links"><a class="source-link" href="source-samples-basic-FilesystemUtils.js.html"><span>samples/basic/FilesystemUtils.js</span><small>open source</small></a></div>
@@ -1321,11 +1365,11 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#GetDrives">GetDrives</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2972</div>
+            <div class="source-location">jsdoc/utils.js:538</div>
         </header>
         <pre class="signature"><code>GetDrives()</code></pre>
         
-        <div class="description"><p>Returns logical drive roots known to Windows, including mapped network drives and removable drives.<br> A returned removable/CD drive may not currently be ready; use <a href="utils.html#GetDriveInfo">utils.GetDriveInfo</a> to query its state.</p></div>
+        <div class="description"><p>Returns logical drive roots known to Windows, including mapped network drives and removable drives.<br> A returned removable/CD drive may not currently be ready; use <a href="utils.html#GetDriveInfo">GetDriveInfo</a> to query its state.</p></div>
         
         
         
@@ -1334,6 +1378,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
             <h3>Returns</h3>
             <div><code>Array&lt;string&gt;</code> — <p>Drive root paths, for example <b>["C:\\", "D:\\"]</b></p></div>
         </section>
+        
         
         
         
@@ -1350,11 +1395,11 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#GetFileSize">GetFileSize</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2983</div>
+            <div class="source-location">jsdoc/utils.js:549</div>
         </header>
         <pre class="signature"><code>GetFileSize(path)</code></pre>
         
-        <div class="description"><p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+        <div class="description"><p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -1374,6 +1419,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
     </article>
 
     <article class="api-item" id="GetFolderSize" data-kind="method" data-name="getfoldersize">
@@ -1382,12 +1428,12 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#GetFolderSize">GetFolderSize</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2992</div>
+            <div class="source-location">jsdoc/utils.js:558</div>
         </header>
         <pre class="signature"><code>GetFolderSize(path)</code></pre>
         
         <div class="description"><p>Calculates the total size of files contained in a directory and its subdirectories.<br> Directory reparse points are not followed. Entries that cannot be accessed are skipped.<br> This is a synchronous operation and may take time for large directory trees.</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -1407,6 +1453,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
         <section class="member-section">
             <h3>Example source</h3>
             <div class="source-links"><a class="source-link" href="source-samples-basic-FilesystemUtils.js.html"><span>samples/basic/FilesystemUtils.js</span><small>open source</small></a></div>
@@ -1419,12 +1466,12 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#GetFolderSizeAsync">GetFolderSizeAsync</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3007</div>
+            <div class="source-location">jsdoc/utils.js:573</div>
         </header>
         <pre class="signature"><code>GetFolderSizeAsync(path)</code></pre>
         
-        <div class="description"><p>Calculates the total size of files contained in a directory and its subdirectories asynchronously.<br> For synchronous calculation, use <a href="utils.html#GetFolderSize">utils.GetFolderSize</a>.<br> Directory reparse points are not followed. Entries that cannot be accessed are skipped.<br> The method returns a task id immediately, and the result is delivered later to <a href="module-Callbacks.html#on_get_folder_size_done">on_get_folder_size_done</a>.<br> Use the returned task id to match the result with the original call.</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+        <div class="description"><p>Calculates the total size of files contained in a directory and its subdirectories asynchronously.<br> For synchronous calculation, use <a href="utils.html#GetFolderSize">GetFolderSize</a>.<br> Directory reparse points are not followed. Entries that cannot be accessed are skipped.<br> The method returns a task id immediately, and the result is delivered later to <a href="module-Callbacks.html#on_get_folder_size_done">on_get_folder_size_done</a>.<br> Use the returned task id to match the result with the original call.</p>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -1448,6 +1495,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
         <section class="member-section">
             <h3>Example source</h3>
             <div class="source-links"><a class="source-link" href="source-samples-basic-FilesystemUtils.js.html"><span>samples/basic/FilesystemUtils.js</span><small>open source</small></a></div>
@@ -1460,11 +1508,11 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#GetLastModified">GetLastModified</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3025</div>
+            <div class="source-location">jsdoc/utils.js:591</div>
         </header>
         <pre class="signature"><code>GetLastModified(path)</code></pre>
         
-        <div class="description"><p>Gets "last modified" attribute for file Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+        <div class="description"><p>Gets "last modified" attribute for file Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -1484,6 +1532,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
     </article>
 
     <article class="api-item" id="GetPackageInfo" data-kind="method" data-name="getpackageinfo">
@@ -1492,7 +1541,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span><span class="flag capability main-thread" title="Available in Worker, but the host operation executes on the foobar2000 main thread.">MAIN THREAD</span></div>
                 <h2><a class="anchor" href="#GetPackageInfo">GetPackageInfo</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3067</div>
+            <div class="source-location">jsdoc/utils.js:633</div>
         </header>
         <pre class="signature"><code>GetPackageInfo(package_id)</code></pre>
         
@@ -1516,6 +1565,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
     </article>
 
     <article class="api-item" id="GetPackagePath" data-kind="method" data-name="getpackagepath">
@@ -1524,11 +1574,11 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span><span class="flag capability main-thread" title="Available in Worker, but the host operation executes on the foobar2000 main thread.">MAIN THREAD</span><span class="flag deprecated">deprecated</span></div>
                 <h2><a class="anchor" href="#GetPackagePath">GetPackagePath</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3077</div>
+            <div class="source-location">jsdoc/utils.js:643</div>
         </header>
         <pre class="signature"><code>GetPackagePath(package_id)</code></pre>
         <div class="notice notice-deprecated"><b>Deprecated.</b></div>
-        <div class="description"><p>Get path to a package directory with the specified id.<br> Throws exception if package is not found. <br> <br> Deprecated: use <a href="utils.html#GetPackageInfo">utils.GetPackageInfo</a> instead.</p></div>
+        <div class="description"><p>Get path to a package directory with the specified id.<br> Throws exception if package is not found. <br> <br> Deprecated: use <a href="utils.html#GetPackageInfo">GetPackageInfo</a> instead.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -1552,6 +1602,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
     </article>
 
     <article class="api-item" id="GetShortPath" data-kind="method" data-name="getshortpath">
@@ -1560,12 +1611,12 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#GetShortPath">GetShortPath</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3035</div>
+            <div class="source-location">jsdoc/utils.js:601</div>
         </header>
         <pre class="signature"><code>GetShortPath(path)</code></pre>
         
         <div class="description"><p>Converts an existing path to its Windows short (8.3) form.<br> Returns an empty string if the path does not exist, the conversion fails, or short-name generation is unavailable for the path.</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -1585,6 +1636,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
         <section class="member-section">
             <h3>Example source</h3>
             <div class="source-links"><a class="source-link" href="source-samples-basic-FilesystemUtils.js.html"><span>samples/basic/FilesystemUtils.js</span><small>open source</small></a></div>
@@ -1597,7 +1649,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#GetSysColour">GetSysColour</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3093</div>
+            <div class="source-location">jsdoc/utils.js:659</div>
         </header>
         <pre class="signature"><code>GetSysColour(index)</code></pre>
         
@@ -1629,6 +1681,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
             <pre class="example"><code><span class="tok-keyword">let</span> splitter_colour = utils.GetSysColour(<span class="tok-number">15</span>);</code></pre>
         </section>
         
+        
     </article>
 
     <article class="api-item" id="GetSystemMetrics" data-kind="method" data-name="getsystemmetrics">
@@ -1637,7 +1690,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#GetSystemMetrics">GetSystemMetrics</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3104</div>
+            <div class="source-location">jsdoc/utils.js:670</div>
         </header>
         <pre class="signature"><code>GetSystemMetrics(index)</code></pre>
         
@@ -1661,6 +1714,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
     </article>
 
     <article class="api-item" id="GetWaveformAsync" data-kind="method" data-name="getwaveformasync">
@@ -1669,11 +1723,11 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#GetWaveformAsync">GetWaveformAsync</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3111</div>
+            <div class="source-location">jsdoc/utils.js:677</div>
         </header>
         <pre class="signature"><code>GetWaveformAsync(handle, points, start, duration, on_progress)</code></pre>
         
-        <div class="description"><p>Decodes an audio track asynchronously and returns a fixed-size waveform amplitude envelope.<br> Each element of the returned <b>Float32Array</b> is a linear amplitude value in the range 0.0..1.0 for the corresponding part of the requested time range.<br> Each output point represents one time interval. The interval is divided into up to 8 local windows; for each non-empty window, the peak absolute sample value across all channels is measured, and those local peaks are averaged to produce the output value. This preserves short transients while avoiding the dense appearance produced by taking a single maximum peak over the entire output interval.<br> Values are not normalized to the loudest point of the track, so their amplitudes remain relative to the decoded audio signal.<br> Decoding uses one sequential decoder pass. Decoded PCM data is not exposed to JavaScript.<br> <br> If <b>on_progress</b> is supplied, finalized contiguous ranges of the output envelope are delivered while decoding is still in progress. The callback receives a <b>Float32Array</b> containing the new values and the zero-based output index where that range begins. Progress chunk size and delivery frequency are implementation details and must not be relied on.<br> <b>For waveform UIs that should appear while decoding, this progressive form is the recommended approach.</b> Use one <a href="utils.html#GetWaveformAsync">utils.GetWaveformAsync</a> call for the whole requested range instead of splitting the track into repeated range calls. One decoder remains open for the sequential pass, avoiding repeated open/seek/decode overhead. For visually smooth rendering, store progress chunks immediately but animate a separate visible front toward the loaded front rather than exposing the native chunk boundaries directly.<br> Return <b>false</b> from <b>on_progress</b> to cancel the native decode. This is recommended when a progressive request becomes obsolete, for example after the focused or playing track changes. Cancellation rejects the returned Promise. Any other return value continues decoding.<br> The Promise still resolves with the complete <b>Float32Array</b> when decoding finishes normally, whether or not a progress callback is used.<br> <br> If <b>duration</b> is 0, the requested range extends from <b>start</b> to the end of the track. If the track length cannot be determined, a non-zero duration must be specified.<br> A range that extends past a known track end is clipped. If <b>start</b> is at or beyond the known track end, a zero-filled array is returned.<br> Decoder or input-opening failures reject the returned Promise.</p></div>
+        <div class="description"><p>Decodes an audio track asynchronously and returns a fixed-size waveform amplitude envelope.<br> Each element of the returned <b>Float32Array</b> is a linear amplitude value in the range 0.0..1.0 for the corresponding part of the requested time range.<br> Each output point represents one time interval. The interval is divided into up to 8 local windows; for each non-empty window, the peak absolute sample value across all channels is measured, and those local peaks are averaged to produce the output value. This preserves short transients while avoiding the dense appearance produced by taking a single maximum peak over the entire output interval.<br> Values are not normalized to the loudest point of the track, so their amplitudes remain relative to the decoded audio signal.<br> Decoding uses one sequential decoder pass. Decoded PCM data is not exposed to JavaScript.<br> <br> If <b>on_progress</b> is supplied, finalized contiguous ranges of the output envelope are delivered while decoding is still in progress. The callback receives a <b>Float32Array</b> containing the new values and the zero-based output index where that range begins. Progress chunk size and delivery frequency are implementation details and must not be relied on.<br> <b>For waveform UIs that should appear while decoding, this progressive form is the recommended approach.</b> Use one <a href="utils.html#GetWaveformAsync">GetWaveformAsync</a> call for the whole requested range instead of splitting the track into repeated range calls. One decoder remains open for the sequential pass, avoiding repeated open/seek/decode overhead. For visually smooth rendering, store progress chunks immediately but animate a separate visible front toward the loaded front rather than exposing the native chunk boundaries directly.<br> Return <b>false</b> from <b>on_progress</b> to cancel the native decode. This is recommended when a progressive request becomes obsolete, for example after the focused or playing track changes. Cancellation rejects the returned Promise. Any other return value continues decoding.<br> The Promise still resolves with the complete <b>Float32Array</b> when decoding finishes normally, whether or not a progress callback is used.<br> <br> If <b>duration</b> is 0, the requested range extends from <b>start</b> to the end of the track. If the track length cannot be determined, a non-zero duration must be specified.<br> A range that extends past a known track end is clipped. If <b>start</b> is at or beyond the known track end, a zero-filled array is returned.<br> Decoder or input-opening failures reject the returned Promise.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -1761,6 +1815,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
 <span class="tok-comment">// See &quot;Focus Track Waveform.js&quot; for a complete rendering example.</span></code></pre>
         </section>
         
+        
         <section class="member-section">
             <h3>Example source</h3>
             <div class="source-links"><a class="source-link" href="source-samples-basic-Focus-Track-Waveform.js.html"><span>samples/basic/Focus Track Waveform.js</span><small>open source</small></a></div>
@@ -1773,12 +1828,12 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#Glob">Glob</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3206</div>
+            <div class="source-location">jsdoc/utils.js:772</div>
         </header>
         <pre class="signature"><code>Glob(pattern, exc_mask, inc_mask)</code></pre>
         
         <div class="description"><p>Retrieves filepaths that match the supplied pattern.</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -1803,6 +1858,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
 <span class="tok-keyword">let</span> arr2 = utils.Glob(fb.ProfilePath + <span class="tok-string">&#39;image*\\album?\\*.jpg&#39;</span>);</code></pre>
         </section>
         
+        
     </article>
 
     <article class="api-item" id="HTTPRequestAsync" data-kind="method" data-name="httprequestasync">
@@ -1811,7 +1867,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#HTTPRequestAsync">HTTPRequestAsync</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:2722</div>
+            <div class="source-location">jsdoc/utils.js:288</div>
         </header>
         <pre class="signature"><code>HTTPRequestAsync(type, url, user_agent_or_headers, post_data)</code></pre>
         
@@ -1853,6 +1909,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
 }</code></pre>
         </section>
         
+        
         <section class="member-section">
             <h3>Example sources</h3>
             <div class="source-links"><a class="source-link" href="source-samples-complete-js-thumbs.js.html"><span>samples/complete/js/thumbs.js</span><small>open source</small></a><a class="source-link" href="source-samples-complete-js-list.js.html"><span>samples/complete/js/list.js</span><small>open source</small></a></div>
@@ -1865,7 +1922,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span></div>
                 <h2><a class="anchor" href="#InputBox">InputBox</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3223</div>
+            <div class="source-location">jsdoc/utils.js:789</div>
         </header>
         <pre class="signature"><code>InputBox(window_id, prompt, caption, default_val, error_on_cancel, help_text)</code></pre>
         
@@ -1907,6 +1964,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
 }</code></pre>
         </section>
         
+        
     </article>
 
     <article class="api-item" id="IsDirectory" data-kind="method" data-name="isdirectory">
@@ -1915,11 +1973,11 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#IsDirectory">IsDirectory</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3251</div>
+            <div class="source-location">jsdoc/utils.js:834</div>
         </header>
         <pre class="signature"><code>IsDirectory(path)</code></pre>
         
-        <div class="description"><p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+        <div class="description"><p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -1939,6 +1997,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
     </article>
 
     <article class="api-item" id="IsFile" data-kind="method" data-name="isfile">
@@ -1947,11 +2006,11 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#IsFile">IsFile</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3260</div>
+            <div class="source-location">jsdoc/utils.js:843</div>
         </header>
         <pre class="signature"><code>IsFile(path)</code></pre>
         
-        <div class="description"><p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+        <div class="description"><p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -1971,6 +2030,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
     </article>
 
     <article class="api-item" id="IsKeyPressed" data-kind="method" data-name="iskeypressed">
@@ -1979,7 +2039,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#IsKeyPressed">IsKeyPressed</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3269</div>
+            <div class="source-location">jsdoc/utils.js:852</div>
         </header>
         <pre class="signature"><code>IsKeyPressed(vkey)</code></pre>
         
@@ -2003,6 +2063,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
     </article>
 
     <article class="api-item" id="ListFonts" data-kind="method" data-name="listfonts">
@@ -2011,17 +2072,17 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#ListFonts">ListFonts</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3306</div>
+            <div class="source-location">jsdoc/utils.js:902</div>
         </header>
         <pre class="signature"><code>ListFonts(mode)</code></pre>
         
-        <div class="description"><p>Gets an array of available font family names. Fonts loaded with <a href="utils.html#LoadFont">utils.LoadFont</a> are included. GDI and DirectWrite can expose different family names for the same font file.</p></div>
+        <div class="description"><p>Lists font family names available to the selected graphics backend, including fonts loaded with <a href="utils.html#LoadFont">LoadFont</a>. GDI and Direct2D organize families differently, so their lists and returned names may differ. Direct2D includes localized family names; duplicate names are removed, preserving their first occurrence.<br> Every returned name can be checked with <a href="utils.html#CheckFont">CheckFont</a> in the same mode.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
             <div class="table-wrap"><table class="params-table">
                 <thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead>
-                <tbody><tr><td><code>mode = 0</code><span class="mini-flag">optional</span></td><td><code>number</code></td><td><p>0 - Auto, 1 - GDI fonts, 2 - DirectWrite fonts</p></td></tr></tbody>
+                <tbody><tr><td><code>mode = 0</code><span class="mini-flag">optional</span></td><td><code>number</code></td><td><p>0 - Auto (current panel backend), 1 - GDI, 2 - Direct2D.</p></td></tr></tbody>
             </table></div>
         </section>
         
@@ -2029,13 +2090,14 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         <section class="member-section compact-section">
             <h3>Returns</h3>
-            <div><code>Array&lt;string&gt;</code> — <p>array of font family names</p></div>
+            <div><code>Array&lt;string&gt;</code> — <p>Available font family names.</p></div>
         </section>
         
         <section class="member-section compact-section">
             <h3>Throws</h3>
-            <div><code><a class="type-link" href="globals.html#Error">Error</a></code> — <p>If Direct2D font enumeration is requested before Direct2D resources are initialized.</p></div>
+            <div><code><a class="type-link" href="globals.html#Error">Error</a></code> — <p>If Direct2D font resources are unavailable.</p></div>
         </section>
+        
         
         
         
@@ -2047,21 +2109,25 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#LoadFont">LoadFont</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3277</div>
+            <div class="source-location">jsdoc/utils.js:860</div>
         </header>
         <pre class="signature"><code>LoadFont(path)</code></pre>
         
-        <div class="description"><p>Loads a font file for private use by the current foobar2000 process. The font is not installed in Windows and is not made available to other processes.</p>
-<p>After a successful call the font becomes available to the foobar2000 process. It can be used by <a href="gdi.html#Font">gdi.Font</a> and <a href="d2d.html#Font">d2d.Font</a> and is visible to other JSplitter panels and Workers. The font is registered privately for the foobar2000 process rather than for JSplitter alone. As a result, it may also become available to native foobar2000 UI and other components that use the Windows font APIs, depending on when they enumerate or create their fonts.</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p>
-<p>The file is registered (cached) once by its normalised absolute path. Calling <b>LoadFont</b> again with the same file returns <b>true</b> without registering it again. Loaded fonts remain available for the lifetime of the foobar2000 process; there is no corresponding unload operation.</p>
-<p>A font may expose different legacy/GDI and typographic/DirectWrite family names. <a href="utils.html#CheckFont">utils.CheckFont</a> can be used to verify a family name after loading, while <a href="utils.html#ListFonts">utils.ListFonts</a> shows the names reported by the GDI and DirectWrite backends.</p></div>
+        <div class="description"><p>Loads a font file for private use by the current foobar2000 process and returns its font family names. The font is not installed in Windows and is not made available to other processes.</p>
+<p>After a successful call the font becomes available to the foobar2000 process. It can be used by <a href="gdi.html#Font">gdi.Font</a> and <a href="d2d.html#Font">d2d.Font</a> and is visible to other JSplitter panels and Workers. Registration is process-wide, so native foobar2000 UI and other components using Windows font APIs may also see the font, depending on when they enumerate or create fonts.</p>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>. Each file is registered once by its normalised absolute path. Loading the same file again returns its saved family names without registering it again. Fonts remain available until foobar2000 exits; there is no corresponding unload operation.</p>
+<p>Returns a non-empty array containing at least one font family name from the file, or — in the case of a TTC/OTC collection — all font family names present in that collection. Styles and localized names are not listed separately. The returned names depend on the panel's drawing mode: GDI may shorten long family names (cause of 31 character Windows font name limit), while Direct2D can return their full names. Use <a href="utils.html#CheckFont">CheckFont</a> with the corresponding mode to check a returned name.</p>
+<div class="doc-note">
+In GDI mode, fonts with family names longer than 31 characters can be rendered with
+<a href="GdiGraphics.html#DrawString">DrawString</a>, but not with <a href="GdiGraphics.html#GdiDrawText">GdiDrawText</a>.
+Direct2D does not have this limitation.
+</div></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
             <div class="table-wrap"><table class="params-table">
                 <thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead>
-                <tbody><tr><td><code>path</code></td><td><code>string</code></td><td><p>Path to a font file, typically a <b>.ttf</b> or <b>.otf</b> file.</p></td></tr></tbody>
+                <tbody><tr><td><code>path</code></td><td><code>string</code></td><td><p>Path to a font file, such as <b>.ttf</b>, <b>.otf</b>, <b>.ttc</b> or <b>.otc</b>.</p></td></tr></tbody>
             </table></div>
         </section>
         
@@ -2069,18 +2135,21 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         <section class="member-section compact-section">
             <h3>Returns</h3>
-            <div><code>boolean</code> — <p><b>true</b> if the font is already loaded or was loaded successfully; <b>false</b> if the file does not exist, cannot be read as a font, contains no usable family, or cannot be registered.</p></div>
+            <div><code>Array&lt;string&gt;|null</code> — <p>A non-empty array of font family names on success, or <b>null</b> if the file is missing, invalid, contains no usable families or cannot be registered.</p></div>
         </section>
         
         
         
         <section class="member-section">
             <h3>Example</h3>
-            <pre class="example"><code><span class="tok-keyword">if</span> (utils.LoadFont(<span class="tok-string">&#39;fonts/Rain Tungsten Medium.ttf&#39;</span>)) {
-    <span class="tok-keyword">const</span> gdiFont = gdi.Font(<span class="tok-string">&#39;Rain Tungsten Medium&#39;</span>, <span class="tok-number">16</span>);
-    ...
+            <pre class="example"><code><span class="tok-keyword">const</span> families = utils.LoadFont(<span class="tok-string">&#39;fonts/Rain Tungsten Medium.ttf&#39;</span>);
+<span class="tok-keyword">if</span> (families) {
+    <span class="tok-keyword">const</span> name = families[<span class="tok-number">0</span>];
+    <span class="tok-keyword">const</span> font = gdi.Font(name, <span class="tok-number">16</span>);
+    console.log(name);
 }</code></pre>
         </section>
+        
         
     </article>
 
@@ -2090,7 +2159,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#MapString">MapString</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3316</div>
+            <div class="source-location">jsdoc/utils.js:915</div>
         </header>
         <pre class="signature"><code>MapString(text, lcid, flags)</code></pre>
         
@@ -2114,6 +2183,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
     </article>
 
     <article class="api-item" id="MD5" data-kind="method" data-name="md5">
@@ -2122,7 +2192,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#MD5">MD5</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3326</div>
+            <div class="source-location">jsdoc/utils.js:925</div>
         </header>
         <pre class="signature"><code>MD5(str)</code></pre>
         
@@ -2146,6 +2216,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
     </article>
 
     <article class="api-item" id="MD5FromFile" data-kind="method" data-name="md5fromfile">
@@ -2154,12 +2225,12 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#MD5FromFile">MD5FromFile</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3335</div>
+            <div class="source-location">jsdoc/utils.js:934</div>
         </header>
         <pre class="signature"><code>MD5FromFile(path)</code></pre>
         
         <div class="description"><p>Calculates MD5 value for file content</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -2179,6 +2250,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
     </article>
 
     <article class="api-item" id="MessageBox" data-kind="method" data-name="messagebox">
@@ -2187,7 +2259,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span></div>
                 <h2><a class="anchor" href="#MessageBox">MessageBox</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3346</div>
+            <div class="source-location">jsdoc/utils.js:945</div>
         </header>
         <pre class="signature"><code>MessageBox(msg, title, buttons, icon, default_button, help_text, window_id)</code></pre>
         
@@ -2211,6 +2283,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
         
         
         
+        
     </article>
 
     <article class="api-item" id="OpenBinaryReader" data-kind="method" data-name="openbinaryreader">
@@ -2219,12 +2292,12 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#OpenBinaryReader">OpenBinaryReader</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3395</div>
+            <div class="source-location">jsdoc/utils.js:994</div>
         </header>
         <pre class="signature"><code>OpenBinaryReader(filename)</code></pre>
         
-        <div class="description"><p>Opens a binary file for incremental reading into a caller-provided <b>Uint8Array</b>.<br> The buffer is reused by the caller, so repeated reads do not allocate a new typed array for every chunk. This is intended for large files or other cases where whole-file <a href="utils.html#ReadBinaryFile">utils.ReadBinaryFile</a> would be inefficient.<br> Reading is synchronous. For one-shot large-file processing, use the reader inside <a href="Worker.html#RunAsync">Worker.RunAsync</a>; for persistent pipelines, use it from a <a href="Worker.html#Worker">Worker</a>. Both approaches keep blocking file I/O off the panel UI thread.<br> Ordinary read failures are reported through <a href="BinaryReader.html#Read">Read</a> and <a href="BinaryReader.html#EOF">EOF</a>>; they are not thrown as exceptions.</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+        <div class="description"><p>Opens a binary file for incremental reading into a caller-provided <b>Uint8Array</b>.<br> The buffer is reused by the caller, so repeated reads do not allocate a new typed array for every chunk. This is intended for large files or other cases where whole-file <a href="utils.html#ReadBinaryFile">ReadBinaryFile</a> would be inefficient.<br> Reading is synchronous. For one-shot large-file processing, use the reader inside <a href="Worker.html#RunAsync">Worker.RunAsync</a>; for persistent pipelines, use it from a <a href="Worker.html#Worker">Worker</a>. Both approaches keep blocking file I/O off the panel UI thread.<br> Ordinary read failures are reported through <a href="BinaryReader.html#Read">Read</a> and <a href="BinaryReader.html#EOF">EOF</a>>; they are not thrown as exceptions.</p>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -2261,6 +2334,7 @@ console.log(<span class="tok-string">`RAM: ${utils.FormatFileSize(info.RAM.Proce
 reader.Close();</code></pre>
         </section>
         
+        
         <section class="member-section">
             <h3>Example source</h3>
             <div class="source-links"><a class="source-link" href="source-samples-basic-Streaming-Binary-IO.js.html"><span>samples/basic/Streaming Binary IO.js</span><small>open source</small></a></div>
@@ -2273,13 +2347,13 @@ reader.Close();</code></pre>
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#OpenBinaryWriter">OpenBinaryWriter</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3428</div>
+            <div class="source-location">jsdoc/utils.js:1027</div>
         </header>
         <pre class="signature"><code>OpenBinaryWriter(filename)</code></pre>
         
         <div class="description"><p>Opens a binary file for incremental writing from a caller-provided <b>Uint8Array</b>. The file is created or truncated when opened. The parent folder must already exist. Reusing the same typed array avoids allocating temporary buffers for every chunk. Write, flush, and close failures are reported through boolean return values.</p>
 <p>Writing is synchronous. For long-running processing, use the writer from a <a href="Worker.html#Worker">Worker</a> to avoid blocking the panel UI.</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -2309,6 +2383,7 @@ reader.Close();</code></pre>
 <span class="tok-keyword">if</span> (!writer.Close()) console.log(<span class="tok-string">&#39;Close failed&#39;</span>);</code></pre>
         </section>
         
+        
         <section class="member-section">
             <h3>Example source</h3>
             <div class="source-links"><a class="source-link" href="source-samples-basic-Streaming-Binary-IO.js.html"><span>samples/basic/Streaming Binary IO.js</span><small>open source</small></a></div>
@@ -2321,12 +2396,12 @@ reader.Close();</code></pre>
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#OpenDatabase">OpenDatabase</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3455</div>
+            <div class="source-location">jsdoc/utils.js:1054</div>
         </header>
         <pre class="signature"><code>OpenDatabase(filename)</code></pre>
         
         <div class="description"><p>Opens or creates a SQLite database for synchronous read/write access by given filename.<br> The special filename <b>:memory:</b> creates an in-memory SQLite database and is not path-resolved. The parent folder of a file-backed database must already exist.<br> Database work is synchronous, so large imports or expensive queries should be run from a <a href="Worker.html#Worker">Worker</a> to avoid blocking the panel UI thread.<br> SQL values should be passed through the optional parameter array instead of being concatenated into the SQL text. Supported parameter types are <b>null, boolean, number, string, ArrayBuffer</b>, and typed-array views.</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -2364,6 +2439,7 @@ reader.Close();</code></pre>
 }</code></pre>
         </section>
         
+        
         <section class="member-section">
             <h3>Example source</h3>
             <div class="source-links"><a class="source-link" href="source-samples-basic-SQLite-Playback-History.js.html"><span>samples/basic/SQLite Playback History.js</span><small>open source</small></a></div>
@@ -2376,12 +2452,12 @@ reader.Close();</code></pre>
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#OpenTextReader">OpenTextReader</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3488</div>
+            <div class="source-location">jsdoc/utils.js:1087</div>
         </header>
         <pre class="signature"><code>OpenTextReader(filename, codepage)</code></pre>
         
-        <div class="description"><p>Opens a text file for incremental, line-by-line reading.<br> Unlike <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>, the whole file is not materialized as one JavaScript string. This makes it suitable for processing large text files incrementally, one line at a time, without requiring the entire file contents to fit in the JavaScript heap.<br> <a href="TextReader.html#ReadLine">ReadLine</a> removes the line terminator. A return value of <b>null</b> means that no next line could be returned; in that case, <a href="TextReader.html#EOF">EOF</a> is <b>true</b> for a clean end of file and <b>false</b> for a read or decoding failure. UTF-16LE/BE and UTF-32LE/BE are supported with codepages 1200/1201 and 12000/12001 respectively.<br> Pass codepage 0 to use automatic charset detection, matching <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.<br> Reading is synchronous. For long-running processing, use the reader from a <a href="Worker.html#Worker">Worker</a> to avoid blocking the panel UI.<br> Ordinary read and decoding failures are reported through <a href="TextReader.html#ReadLine">ReadLine</a> and <a href="TextReader.html#EOF">EOF</a>; they are not thrown as exceptions.</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+        <div class="description"><p>Opens a text file for incremental, line-by-line reading.<br> Unlike <a href="utils.html#ReadTextFile">ReadTextFile</a>, the whole file is not materialized as one JavaScript string. This makes it suitable for processing large text files incrementally, one line at a time, without requiring the entire file contents to fit in the JavaScript heap.<br> <a href="TextReader.html#ReadLine">ReadLine</a> removes the line terminator. A return value of <b>null</b> means that no next line could be returned; in that case, <a href="TextReader.html#EOF">EOF</a> is <b>true</b> for a clean end of file and <b>false</b> for a read or decoding failure. UTF-16LE/BE and UTF-32LE/BE are supported with codepages 1200/1201 and 12000/12001 respectively.<br> Pass codepage 0 to use automatic charset detection, matching <a href="utils.html#ReadTextFile">ReadTextFile</a>.<br> Reading is synchronous. For long-running processing, use the reader from a <a href="Worker.html#Worker">Worker</a> to avoid blocking the panel UI.<br> Ordinary read and decoding failures are reported through <a href="TextReader.html#ReadLine">ReadLine</a> and <a href="TextReader.html#EOF">EOF</a>; they are not thrown as exceptions.</p>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -2419,6 +2495,7 @@ reader.Close();</code></pre>
 reader.Close();</code></pre>
         </section>
         
+        
         <section class="member-section">
             <h3>Example source</h3>
             <div class="source-links"><a class="source-link" href="source-samples-basic-Streaming-Text-IO.js.html"><span>samples/basic/Streaming Text IO.js</span><small>open source</small></a></div>
@@ -2431,12 +2508,12 @@ reader.Close();</code></pre>
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#OpenTextWriter">OpenTextWriter</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3905</div>
+            <div class="source-location">jsdoc/utils.js:1505</div>
         </header>
         <pre class="signature"><code>OpenTextWriter(filename, write_bom, codepage)</code></pre>
         
         <div class="description"><p>Opens a text file for incremental writing.<br> The file is created or truncated when opened. The parent folder must already exist.<br> UTF-8 is used by default. UTF-16LE (1200), UTF-16BE (1201), UTF-32LE (12000), UTF-32BE (12001), and other valid Windows codepages are also supported.<br> If <b>write_bom</b> is true, the matching BOM is written for UTF-8, UTF-16, and UTF-32. Other Windows codepages do not have a BOM and ignore this option.<br> Use <a href="TextWriter.html#Write">Write</a> to append text without a line terminator or <a href="TextWriter.html#WriteLine">WriteLine</a> to append text followed by CRLF. Encoding and I/O failures are reported through boolean return values. This avoids building one large JavaScript string before writing a large file.<br> Writing is synchronous. For one-shot large-file generation, use the writer inside <a href="Worker.html#RunAsync">Worker.RunAsync</a>; for persistent pipelines, use it from a <a href="Worker.html#Worker">Worker</a>. Both approaches keep blocking file I/O off the panel UI thread.</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -2472,6 +2549,7 @@ reader.Close();</code></pre>
 <span class="tok-keyword">if</span> (!writer.Close()) console.log(<span class="tok-string">&#39;Close failed&#39;</span>);</code></pre>
         </section>
         
+        
         <section class="member-section">
             <h3>Example source</h3>
             <div class="source-links"><a class="source-link" href="source-samples-basic-Streaming-Text-IO.js.html"><span>samples/basic/Streaming Text IO.js</span><small>open source</small></a></div>
@@ -2484,11 +2562,11 @@ reader.Close();</code></pre>
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#ParseHtml">ParseHtml</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3360</div>
+            <div class="source-location">jsdoc/utils.js:959</div>
         </header>
         <pre class="signature"><code>ParseHtml(html)</code></pre>
         
-        <div class="description"><p>Parses an HTML string and returns a lightweight DOM-like document.<br> <br> This parser is backed by the native HTML parser. It does not use ActiveX, MSHTML, a browser engine, or external resource loading.<br> <br> Notes:<br> - The input must be HTML text, not a file path.<br> - The returned API is DOM-like, but it is not a full browser DOM.<br> - CSS, layout, visibility, scripts, network loading, and browser events are not processed.<br> - <b>innerText</b> is currently an alias of <b>textContent</b>.<br> - The method returns null if the document could not be created.<br></p></div>
+        <div class="description"><p>Parses an HTML string and returns a lightweight DOM-like document.<br> <br> This parser is backed by the native HTML parser. It does not use ActiveX, MSHTML, a browser engine, or external resource loading.<br> <br> Notes:<br> - The input must be HTML text, not a file path.<br> - The returned API is DOM-like, but it is not a full browser DOM.<br> - CSS, layout, visibility, scripts, network loading, and browser events are not processed.<br> - <a href="HtmlDocument.html#innerText">innerText</a> is currently an alias of <a href="HtmlDocument.html#textContent">textContent</a>.<br> - The method returns null if the document could not be created.<br></p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -2513,6 +2591,7 @@ reader.Close();</code></pre>
 <span class="tok-keyword">if</span> (doc) console.log(doc.body.textContent); <span class="tok-comment">// &quot;Hello world&quot;</span></code></pre>
         </section>
         
+        
         <section class="member-section">
             <h3>Example source</h3>
             <div class="source-links"><a class="source-link" href="source-samples-basic-ParseHtml.js.html"><span>samples/basic/ParseHtml.js</span><small>open source</small></a></div>
@@ -2525,7 +2604,7 @@ reader.Close();</code></pre>
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#PathWildcardMatch">PathWildcardMatch</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3384</div>
+            <div class="source-location">jsdoc/utils.js:983</div>
         </header>
         <pre class="signature"><code>PathWildcardMatch(pattern, str)</code></pre>
         
@@ -2549,6 +2628,7 @@ reader.Close();</code></pre>
         
         
         
+        
     </article>
 
     <article class="api-item" id="ReadBinaryFile" data-kind="method" data-name="readbinaryfile">
@@ -2557,11 +2637,11 @@ reader.Close();</code></pre>
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#ReadBinaryFile">ReadBinaryFile</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3603</div>
+            <div class="source-location">jsdoc/utils.js:1202</div>
         </header>
         <pre class="signature"><code>ReadBinaryFile(path)</code></pre>
         
-        <div class="description"><p>Read a file as raw binary.<br> For large files, consider <a href="utils.html#OpenBinaryReader">utils.OpenBinaryReader</a>; it reads incrementally into a reusable caller-provided buffer instead of allocating one typed array for the whole file. Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+        <div class="description"><p>Read a file as raw binary.<br> For large files, consider <a href="utils.html#OpenBinaryReader">OpenBinaryReader</a>; it reads incrementally into a reusable caller-provided buffer instead of allocating one typed array for the whole file. Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -2581,6 +2661,7 @@ reader.Close();</code></pre>
         
         
         
+        
         <section class="member-section">
             <h3>Example source</h3>
             <div class="source-links"><a class="source-link" href="source-samples-basic-CreateImageFromPixelData.js.html"><span>samples/basic/CreateImageFromPixelData.js</span><small>open source</small></a></div>
@@ -2593,12 +2674,12 @@ reader.Close();</code></pre>
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#ReadINI">ReadINI</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3616</div>
+            <div class="source-location">jsdoc/utils.js:1215</div>
         </header>
         <pre class="signature"><code>ReadINI(filename, section, key, default_val)</code></pre>
         
         <div class="description"><p>Note: this only returns up to 255 characters per value.</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -2622,6 +2703,7 @@ reader.Close();</code></pre>
             <pre class="example"><code><span class="tok-keyword">let</span> username = utils.ReadINI(<span class="tok-string">&quot;e:\\my_file.ini&quot;</span>, <span class="tok-string">&quot;Last.fm&quot;</span>, <span class="tok-string">&quot;username&quot;</span>);</code></pre>
         </section>
         
+        
     </article>
 
     <article class="api-item" id="ReadTextFile" data-kind="method" data-name="readtextfile">
@@ -2630,11 +2712,11 @@ reader.Close();</code></pre>
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#ReadTextFile">ReadTextFile</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3526</div>
+            <div class="source-location">jsdoc/utils.js:1125</div>
         </header>
         <pre class="signature"><code>ReadTextFile(filename, codepage)</code></pre>
         
-        <div class="description"><p>Performance note: supply codepage argument if it is known, since codepage detection might take some time.<br> UTF-8, UTF-16LE/BE, UTF-32LE/BE, and supported Windows codepages use the same decoding rules as <a href="utils.html#OpenTextReader">utils.OpenTextReader</a>. A matching BOM is removed for UTF encodings.<br> For large line-oriented files, consider <a href="utils.html#OpenTextReader">utils.OpenTextReader</a>; it avoids creating one JavaScript string containing the entire file.</p>
+        <div class="description"><p>Performance note: supply codepage argument if it is known, since codepage detection might take some time.<br> UTF-8, UTF-16LE/BE, UTF-32LE/BE, and supported Windows codepages use the same decoding rules as <a href="utils.html#OpenTextReader">OpenTextReader</a>. A matching BOM is removed for UTF encodings.<br> For large line-oriented files, consider <a href="utils.html#OpenTextReader">OpenTextReader</a>; it avoids creating one JavaScript string containing the entire file.</p>
 <div class="doc-note warning">
 <b>Filesystem path resolution:</b> absolute paths are used as-is. Relative paths are resolved against the file containing the current call. For the main script this is the main script directory; for an included script or a file-backed Worker it is that script's own directory. If there is no file-backed caller, the existing host fallback is used (the Worker's relative-path root, or the component directory for an in-memory panel script).
 </div></div>
@@ -2661,6 +2743,7 @@ reader.Close();</code></pre>
             <pre class="example"><code><span class="tok-keyword">let</span> text = utils.ReadTextFile(<span class="tok-string">&quot;E:\\some text file.txt&quot;</span>);</code></pre>
         </section>
         
+        
     </article>
 
     <article class="api-item" id="ReadUTF8" data-kind="method" data-name="readutf8">
@@ -2669,13 +2752,13 @@ reader.Close();</code></pre>
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#ReadUTF8">ReadUTF8</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3545</div>
+            <div class="source-location">jsdoc/utils.js:1144</div>
         </header>
         <pre class="signature"><code>ReadUTF8(path)</code></pre>
         
         <div class="description"><p>Returns a string. Will be empty if path doesn't exist or there was an error opening it.</p>
-<p>For UTF8 files with or without BOM. If you're unsure about the file encoding, continue to use <a href="utils.html#ReadTextFile">utils.ReadTextFile</a></p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+<p>For UTF8 files with or without BOM. If you're unsure about the file encoding, continue to use <a href="utils.html#ReadTextFile">ReadTextFile</a></p>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -2695,6 +2778,7 @@ reader.Close();</code></pre>
         
         
         
+        
     </article>
 
     <article class="api-item" id="RecyclePath" data-kind="method" data-name="recyclepath">
@@ -2703,12 +2787,12 @@ reader.Close();</code></pre>
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span><span class="flag capability main-thread" title="Available in Worker, but the host operation executes on the foobar2000 main thread.">MAIN THREAD</span></div>
                 <h2><a class="anchor" href="#RecyclePath">RecyclePath</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3558</div>
+            <div class="source-location">jsdoc/utils.js:1157</div>
         </header>
         <pre class="signature"><code>RecyclePath(path)</code></pre>
         
         <div class="description"><p>Moves a file or directory to the Recycle Bin.</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -2728,6 +2812,7 @@ reader.Close();</code></pre>
         
         
         
+        
     </article>
 
     <article class="api-item" id="RemovePath" data-kind="method" data-name="removepath">
@@ -2736,11 +2821,11 @@ reader.Close();</code></pre>
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#RemovePath">RemovePath</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3570</div>
+            <div class="source-location">jsdoc/utils.js:1169</div>
         </header>
         <pre class="signature"><code>RemovePath(path)</code></pre>
         
-        <div class="description"><p>Returns a number to indicate how many files/folders were removed.<br> May be 0 if the path did not exist or -1 if some other internal error occurred. Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+        <div class="description"><p>Returns a number to indicate how many files/folders were removed.<br> May be 0 if the path did not exist or -1 if some other internal error occurred. Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -2760,6 +2845,7 @@ reader.Close();</code></pre>
         
         
         
+        
     </article>
 
     <article class="api-item" id="RenamePath" data-kind="method" data-name="renamepath">
@@ -2768,12 +2854,12 @@ reader.Close();</code></pre>
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#RenamePath">RenamePath</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3581</div>
+            <div class="source-location">jsdoc/utils.js:1180</div>
         </header>
         <pre class="signature"><code>RenamePath(from, to)</code></pre>
         
         <div class="description"><p>Renames file or folder path.</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -2793,6 +2879,7 @@ reader.Close();</code></pre>
         
         
         
+        
     </article>
 
     <article class="api-item" id="ReplaceIllegalChars" data-kind="method" data-name="replaceillegalchars">
@@ -2801,7 +2888,7 @@ reader.Close();</code></pre>
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#ReplaceIllegalChars">ReplaceIllegalChars</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3593</div>
+            <div class="source-location">jsdoc/utils.js:1192</div>
         </header>
         <pre class="signature"><code>ReplaceIllegalChars(str, strip_trailing_periods)</code></pre>
         
@@ -2825,6 +2912,7 @@ reader.Close();</code></pre>
         
         
         
+        
     </article>
 
     <article class="api-item" id="Run" data-kind="method" data-name="run">
@@ -2833,17 +2921,17 @@ reader.Close();</code></pre>
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span><span class="flag capability main-thread" title="Available in Worker, but the host operation executes on the foobar2000 main thread.">MAIN THREAD</span></div>
                 <h2><a class="anchor" href="#Run">Run</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3633</div>
+            <div class="source-location">jsdoc/utils.js:1232</div>
         </header>
         <pre class="signature"><code>Run(target, args, working_dir, verb, show, wait)</code></pre>
         
-        <div class="description"><p>Runs a file, executable, URL, or document through the Windows shell.<br> This method uses ShellExecuteEx, so it supports shell verbs, file associations, URLs, and elevation through "runas".<br> Unlike <a href="utils.html#RunCmdAsync">RunCmdAsync</a>, this method does not capture stdout or stderr and does not provide timeout handling.<br> If wait is true, the call blocks until the launched process exits, when a process handle is available.<br> Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>. This applies only to <b>working_dir</b>; <b>target</b> is not path-resolved.<br></p></div>
+        <div class="description"><p>Runs a file, executable, URL, or document through the Windows shell.<br> This method uses ShellExecuteEx, so it supports shell verbs, file associations, URLs, and elevation through "runas".<br> Unlike <a href="utils.html#RunCmdAsync">RunCmdAsync</a>, this method does not capture stdout or stderr and does not provide timeout handling.<br> If wait is true, the call blocks until the launched process exits, when a process handle is available.<br> Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>. This applies only to <b>working_dir</b>; <b>target</b> is not path-resolved.<br></p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
             <div class="table-wrap"><table class="params-table">
                 <thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead>
-                <tbody><tr><td><code>target</code></td><td><code>string</code></td><td><p>File, executable, URL, or document to run/open.<br> If this value is empty, the method returns a RunResult with OK=false and Win32Error=ERROR_INVALID_PARAMETER.<br></p></td></tr><tr><td><code>args</code><span class="mini-flag">optional</span></td><td><code>string|string[]</code></td><td><p>Command line arguments.<br> If a string is passed, it is appended as-is.<br> If an array is passed, each item is quoted automatically when needed.<br> For documents, URLs, or shell verbs that do not use parameters, this can be omitted.<br> For complex cmd.exe commands using shell syntax such as redirection, pipes, &, or &&, a string is usually more appropriate.<br></p></td></tr><tr><td><code>working_dir = &quot;&quot;</code><span class="mini-flag">optional</span></td><td><code>string</code></td><td><p>Working directory for the process.<br> Pass an empty string to use the default working directory.<br></p></td></tr><tr><td><code>verb = &quot;&quot;</code><span class="mini-flag">optional</span></td><td><code>string</code></td><td><p>Shell verb to use.<br> Pass an empty string to use the default verb.<br> Common values are "open", "edit", "print", and "runas".<br> Use "runas" to request elevation through UAC.<br></p></td></tr><tr><td><code>show = ShowWindow.Hide</code><span class="mini-flag">optional</span></td><td><code>number</code></td><td><p>Requested window display mode.<br> Use one of the ShowWindow values, for example ShowWindow.Hide or ShowWindow.Show.<br> The target application or shell handler may ignore this value.<br></p></td></tr><tr><td><code>wait = false</code><span class="mini-flag">optional</span></td><td><code>boolean</code></td><td><p>Whether to wait for the launched process to exit.<br> If false, OK means that ShellExecuteEx accepted the request.<br> If true, the method waits for the launched process to exit when a process handle is available, and then fills ExitCode.<br> When wait=true and a process exit code is available, OK is true only if the process exits with code 0.<br> A non-zero process exit code is reported as OK=false, with Win32Error usually remaining 0.<br> If wait=true but no process handle is available, OK=false and Win32Error=ERROR_INVALID_HANDLE.<br> Be careful: wait=true blocks the current script until the process exits and has no timeout.<br> Use RunCmdAsync if you need asynchronous completion, stdout/stderr capture, or timeout handling.<br></p></td></tr></tbody>
+                <tbody><tr><td><code>target</code></td><td><code>string</code></td><td><p>File, executable, URL, or document to run/open.<br> If this value is empty, the method returns a <a href="RunResult.html#RunResult">RunResult</a> with OK=false and Win32Error=ERROR_INVALID_PARAMETER.<br></p></td></tr><tr><td><code>args</code><span class="mini-flag">optional</span></td><td><code>string|string[]</code></td><td><p>Command line arguments.<br> If a string is passed, it is appended as-is.<br> If an array is passed, each item is quoted automatically when needed.<br> For documents, URLs, or shell verbs that do not use parameters, this can be omitted.<br> For complex cmd.exe commands using shell syntax such as redirection, pipes, &, or &&, a string is usually more appropriate.<br></p></td></tr><tr><td><code>working_dir = &quot;&quot;</code><span class="mini-flag">optional</span></td><td><code>string</code></td><td><p>Working directory for the process.<br> Pass an empty string to use the default working directory.<br></p></td></tr><tr><td><code>verb = &quot;&quot;</code><span class="mini-flag">optional</span></td><td><code>string</code></td><td><p>Shell verb to use.<br> Pass an empty string to use the default verb.<br> Common values are "open", "edit", "print", and "runas".<br> Use "runas" to request elevation through UAC.<br></p></td></tr><tr><td><code>show = ShowWindow.Hide</code><span class="mini-flag">optional</span></td><td><code>number</code></td><td><p>Requested window display mode.<br> Use one of the <a href="module-Flags.html#ShowWindow">ShowWindow</a> values, for example <a href="module-Flags.html#Hide">ShowWindow.Hide</a> or <a href="module-Flags.html#Show">ShowWindow.Show</a>.<br> The target application or shell handler may ignore this value.<br></p></td></tr><tr><td><code>wait = false</code><span class="mini-flag">optional</span></td><td><code>boolean</code></td><td><p>Whether to wait for the launched process to exit.<br> If false, OK means that ShellExecuteEx accepted the request.<br> If true, the method waits for the launched process to exit when a process handle is available, and then fills ExitCode.<br> When wait=true and a process exit code is available, OK is true only if the process exits with code 0.<br> A non-zero process exit code is reported as OK=false, with Win32Error usually remaining 0.<br> If wait=true but no process handle is available, OK=false and Win32Error=ERROR_INVALID_HANDLE.<br> Be careful: wait=true blocks the current script until the process exits and has no timeout.<br> Use <a href="utils.html#RunCmdAsync">RunCmdAsync</a> if you need asynchronous completion, stdout/stderr capture, or timeout handling.<br></p></td></tr></tbody>
             </table></div>
         </section>
         
@@ -2886,6 +2974,7 @@ console.log(result.Win32Error); <span class="tok-comment">// 0: process was star
 );</code></pre>
         </section>
         
+        
     </article>
 
     <article class="api-item" id="RunCmdAsync" data-kind="method" data-name="runcmdasync">
@@ -2894,11 +2983,11 @@ console.log(result.Win32Error); <span class="tok-comment">// 0: process was star
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#RunCmdAsync">RunCmdAsync</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3717</div>
+            <div class="source-location">jsdoc/utils.js:1316</div>
         </header>
         <pre class="signature"><code>RunCmdAsync(app, args, working_dir, show, timeout_ms)</code></pre>
         
-        <div class="description"><p>Runs an external process asynchronously.<br> Standard output and standard error are captured separately.<br> The method returns a task id immediately, and the result is delivered later to on_run_cmd_async_done.<br> Completion callbacks may arrive in a different order than the RunCmdAsync calls were made.<br> Use the returned task id to match the result with the original RunCmdAsync call.<br> If the process does not finish before timeout_ms, the whole process tree is terminated.<br> Pass 0 as timeout_ms to wait indefinitely.<br> Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>. This applies only to <b>working_dir</b>; <b>app</b> is not path-resolved.<br></p></div>
+        <div class="description"><p>Runs an external process asynchronously.<br> Standard output and standard error are captured separately.<br> The method returns a task id immediately, and the result is delivered later to on_run_cmd_async_done.<br> Completion callbacks may arrive in a different order than the <a href="utils.html#RunCmdAsync">RunCmdAsync</a> calls were made.<br> Use the returned task id to match the result with the original <a href="utils.html#RunCmdAsync">RunCmdAsync</a> call.<br> If the process does not finish before timeout_ms, the whole process tree is terminated.<br> Pass 0 as timeout_ms to wait indefinitely.<br> Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>. This applies only to <b>working_dir</b>; <b>app</b> is not path-resolved.<br></p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -2922,6 +3011,7 @@ console.log(result.Win32Error); <span class="tok-comment">// 0: process was star
         
         
         
+        
     </article>
 
     <article class="api-item" id="SetClipboardText" data-kind="method" data-name="setclipboardtext">
@@ -2930,7 +3020,7 @@ console.log(result.Win32Error); <span class="tok-comment">// 0: process was star
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span><span class="flag capability main-thread" title="Available in Worker, but the host operation executes on the foobar2000 main thread.">MAIN THREAD</span></div>
                 <h2><a class="anchor" href="#SetClipboardText">SetClipboardText</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3755</div>
+            <div class="source-location">jsdoc/utils.js:1354</div>
         </header>
         <pre class="signature"><code>SetClipboardText(text)</code></pre>
         
@@ -2950,6 +3040,7 @@ console.log(result.Win32Error); <span class="tok-comment">// 0: process was star
         
         
         
+        
     </article>
 
     <article class="api-item" id="SHA1" data-kind="method" data-name="sha1">
@@ -2958,7 +3049,7 @@ console.log(result.Win32Error); <span class="tok-comment">// 0: process was star
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#SHA1">SHA1</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3762</div>
+            <div class="source-location">jsdoc/utils.js:1361</div>
         </header>
         <pre class="signature"><code>SHA1(str)</code></pre>
         
@@ -2982,6 +3073,7 @@ console.log(result.Win32Error); <span class="tok-comment">// 0: process was star
         
         
         
+        
     </article>
 
     <article class="api-item" id="SHA1FromFile" data-kind="method" data-name="sha1fromfile">
@@ -2990,12 +3082,12 @@ console.log(result.Win32Error); <span class="tok-comment">// 0: process was star
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#SHA1FromFile">SHA1FromFile</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3771</div>
+            <div class="source-location">jsdoc/utils.js:1370</div>
         </header>
         <pre class="signature"><code>SHA1FromFile(path)</code></pre>
         
         <div class="description"><p>Calculates SHA1 value for file content</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -3015,6 +3107,7 @@ console.log(result.Win32Error); <span class="tok-comment">// 0: process was star
         
         
         
+        
     </article>
 
     <article class="api-item" id="ShowHtmlDialog" data-kind="method" data-name="showhtmldialog">
@@ -3023,7 +3116,7 @@ console.log(result.Win32Error); <span class="tok-comment">// 0: process was star
                 <div class="eyebrow"><span class="kind kind-method">method</span></div>
                 <h2><a class="anchor" href="#ShowHtmlDialog">ShowHtmlDialog</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3782</div>
+            <div class="source-location">jsdoc/utils.js:1381</div>
         </header>
         <pre class="signature"><code>ShowHtmlDialog(window_id, code_or_path, options)</code></pre>
         
@@ -3043,20 +3136,21 @@ console.log(result.Win32Error); <span class="tok-comment">// 0: process was star
     passing them and restore them with <b>JSON.parse()</b> inside html.
   </li>
 </ul>
-<p>JSplitter objects such as <b>FbMetadbHandle</b>, <b>GdiBitmap</b> and <b>D2DBitmap</b> cannot be passed through this bridge.<br> <br> The following properties are available through <b>window.external</b> inside the html dialog:<br></p>
+<p>JSplitter objects such as <a href="FbMetadbHandle.html#FbMetadbHandle">FbMetadbHandle</a>, <a href="GdiBitmap.html#GdiBitmap">GdiBitmap</a> and <a href="D2DBitmap.html#D2DBitmap">D2DBitmap</a> cannot be passed through this bridge.<br> <br> The following properties are available through <b>window.external</b> inside the html dialog:<br></p>
 <ul>
   <li><b>dialogArguments</b> - read-only value containing <b>options.data</b></li>
   <li>
     <b>dialogWindow</b> - read-only native window handle (HWND) of the html dialog, represented as a number.<br>
     It can be passed as <b>window_id</b> to JSplitter modal dialog functions to make the html dialog their owner, e.g.<br>
-    <a href="utils.html#ColourPicker">utils.ColourPicker</a><br>
-    <a href="utils.html#FontPicker">utils.FontPicker</a><br>
-    <a href="utils.html#InputBox">utils.InputBox</a><br>
+    <a href="utils.html#ColourPicker">ColourPicker</a><br>
+    <a href="utils.html#FontPicker">FontPicker</a><br>
+    <a href="utils.html#InputBox">InputBox</a><br>
+    <a href="utils.html#TextBox">TextBox</a><br>
     <a href="plman.html#ShowPlaylistLockUI">plman.ShowPlaylistLockUI</a><br>
-    <a href="utils.html#FilePicker">utils.FilePicker</a><br>
-    <a href="utils.html#FolderPicker">utils.FolderPicker</a><br>
-    <a href="utils.html#MessageBox">utils.MessageBox</a><br>
-    <a href="utils.html#ShowHtmlDialog">utils.ShowHtmlDialog</a><br>
+    <a href="utils.html#FilePicker">FilePicker</a><br>
+    <a href="utils.html#FolderPicker">FolderPicker</a><br>
+    <a href="utils.html#MessageBox">MessageBox</a><br>
+    <a href="utils.html#ShowHtmlDialog">ShowHtmlDialog</a><br>
     The handle is valid only while the html dialog exists.
   </li>
 </ul></div>
@@ -3083,6 +3177,7 @@ console.log(result.Win32Error); <span class="tok-comment">// 0: process was star
             <div class="example-caption">Dialog from file</div><pre class="example"><code>utils.ShowHtmlDialog(<span class="tok-number">0</span>, <span class="tok-string">`file://${fb.ComponentPath}samples/basic/html/PopupWithCheckBox.html`</span>);</code></pre>
         </section>
         
+        
         <section class="member-section">
             <h3>Example source</h3>
             <div class="source-links"><a class="source-link" href="source-samples-basic-HtmlDialogWithCheckBox.js.html"><span>samples/basic/HtmlDialogWithCheckBox.js</span><small>open source</small></a></div>
@@ -3095,7 +3190,7 @@ console.log(result.Win32Error); <span class="tok-comment">// 0: process was star
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#SplitFilePath">SplitFilePath</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3850</div>
+            <div class="source-location">jsdoc/utils.js:1450</div>
         </header>
         <pre class="signature"><code>SplitFilePath(path)</code></pre>
         
@@ -3126,6 +3221,48 @@ console.log(result.Win32Error); <span class="tok-comment">// 0: process was star
 <span class="tok-comment">// arr[2] &lt;= &#39;.txt&#39;</span></code></pre>
         </section>
         
+        
+    </article>
+
+    <article class="api-item" id="TextBox" data-kind="method" data-name="textbox">
+        <header class="api-item-header">
+            <div>
+                <div class="eyebrow"><span class="kind kind-method">method</span></div>
+                <h2><a class="anchor" href="#TextBox">TextBox</a></h2>
+            </div>
+            <div class="source-location">jsdoc/utils.js:817</div>
+        </header>
+        <pre class="signature"><code>TextBox(window_id, prompt, caption, default_val, error_on_cancel, help_text)</code></pre>
+        
+        <div class="description"><p>Displays a resizable dialog with a multi-line text edit area.</p></div>
+        
+        <section class="member-section">
+            <h3>Parameters</h3>
+            <div class="table-wrap"><table class="params-table">
+                <thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead>
+                <tbody><tr><td><code>window_id</code></td><td><code>number</code></td><td><p>Native window handle (HWND) to use as the dialog owner. Pass 0 to use the default foobar2000 window.</p></td></tr><tr><td><code>prompt</code></td><td><code>string</code></td><td></td></tr><tr><td><code>caption</code></td><td><code>string</code></td><td></td></tr><tr><td><code>default_val = &#39;&#39;</code><span class="mini-flag">optional</span></td><td><code>string</code></td><td></td></tr><tr><td><code>error_on_cancel = false</code><span class="mini-flag">optional</span></td><td><code>boolean</code></td><td><p>If set to true, cancelling the dialog throws an error.</p></td></tr><tr><td><code>help_text = &#39;&#39;</code><span class="mini-flag">optional</span></td><td><code>string</code></td><td><p>If not empty, a Help button will show in the dialog. If <b>help_text</b> begins with "http://" or "https://", it will launch a web browser otherwise it will open a popup window containing the text.</p></td></tr></tbody>
+            </table></div>
+        </section>
+        
+        
+        
+        <section class="member-section compact-section">
+            <h3>Returns</h3>
+            <div><code>string</code></div>
+        </section>
+        
+        <section class="member-section compact-section">
+            <h3>Throws</h3>
+            <div><code><a class="type-link" href="globals.html#Error">Error</a></code> — <p>If no valid owner window is supplied and the panel host is not fully initialized, or the dialog is cancelled while <b>error_on_cancel</b> is true.</p></div>
+        </section>
+        
+        
+        <section class="member-section">
+            <h3>Example</h3>
+            <pre class="example"><code><span class="tok-keyword">let</span> text = utils.TextBox(<span class="tok-number">0</span>, <span class="tok-string">&quot;Enter text&quot;</span>, <span class="tok-string">&quot;JSplitter&quot;</span>, <span class="tok-string">&quot;First line\nSecond line&quot;</span>);</code></pre>
+        </section>
+        
+        
     </article>
 
     <article class="api-item" id="WriteBinaryFile" data-kind="method" data-name="writebinaryfile">
@@ -3134,11 +3271,11 @@ console.log(result.Win32Error); <span class="tok-comment">// 0: process was star
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#WriteBinaryFile">WriteBinaryFile</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3863</div>
+            <div class="source-location">jsdoc/utils.js:1463</div>
         </header>
         <pre class="signature"><code>WriteBinaryFile(path, data)</code></pre>
         
-        <div class="description"><p>Write raw binary data to a file.<br> For large output, consider <a href="utils.html#OpenBinaryWriter">utils.OpenBinaryWriter</a>; it writes incrementally from a reusable caller-provided buffer. Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+        <div class="description"><p>Write raw binary data to a file.<br> For large output, consider <a href="utils.html#OpenBinaryWriter">OpenBinaryWriter</a>; it writes incrementally from a reusable caller-provided buffer. Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -3178,6 +3315,7 @@ utils.WriteBinaryFile(<span class="tok-string">&quot;D:\\Field.bin&quot;</span>,
 }</code></pre>
         </section>
         
+        
     </article>
 
     <article class="api-item" id="WriteINI" data-kind="method" data-name="writeini">
@@ -3186,11 +3324,11 @@ utils.WriteBinaryFile(<span class="tok-string">&quot;D:\\Field.bin&quot;</span>,
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#WriteINI">WriteINI</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3890</div>
+            <div class="source-location">jsdoc/utils.js:1490</div>
         </header>
         <pre class="signature"><code>WriteINI(filename, section, key, val)</code></pre>
         
-        <div class="description"><p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+        <div class="description"><p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -3214,6 +3352,7 @@ utils.WriteBinaryFile(<span class="tok-string">&quot;D:\\Field.bin&quot;</span>,
             <pre class="example"><code>utils.WriteINI(<span class="tok-string">&quot;e:\\my_file.ini&quot;</span>, <span class="tok-string">&quot;Last.fm&quot;</span>, <span class="tok-string">&quot;username&quot;</span>, <span class="tok-string">&quot;Bob&quot;</span>);</code></pre>
         </section>
         
+        
     </article>
 
     <article class="api-item" id="WriteTextFile" data-kind="method" data-name="writetextfile">
@@ -3222,12 +3361,12 @@ utils.WriteBinaryFile(<span class="tok-string">&quot;D:\\Field.bin&quot;</span>,
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#WriteTextFile">WriteTextFile</a></h2>
             </div>
-            <div class="source-location">js/foo_uie_jsplitter.js:3941</div>
+            <div class="source-location">jsdoc/utils.js:1541</div>
         </header>
         <pre class="signature"><code>WriteTextFile(filename, content, write_bom, codepage)</code></pre>
         
-        <div class="description"><p>Note: the parent folder must already exist.<br> UTF-8 is used by default, matching <a href="utils.html#OpenTextWriter">utils.OpenTextWriter</a>. UTF-16LE (1200), UTF-16BE (1201), UTF-32LE (12000), UTF-32BE (12001), and other valid Windows codepages are also supported.<br> If <b>write_bom</b> is true, the matching BOM is written for UTF-8, UTF-16, and UTF-32. Other Windows codepages do not have a BOM and ignore this option.<br> For large output, consider <a href="utils.html#OpenTextWriter">utils.OpenTextWriter</a>; it writes incrementally and does not require one large JavaScript string containing the entire file.</p>
-<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">utils.ReadTextFile</a>.</p></div>
+        <div class="description"><p>Note: the parent folder must already exist.<br> UTF-8 is used by default, matching <a href="utils.html#OpenTextWriter">OpenTextWriter</a>. UTF-16LE (1200), UTF-16BE (1201), UTF-32LE (12000), UTF-32BE (12001), and other valid Windows codepages are also supported.<br> If <b>write_bom</b> is true, the matching BOM is written for UTF-8, UTF-16, and UTF-32. Other Windows codepages do not have a BOM and ignore this option.<br> For large output, consider <a href="utils.html#OpenTextWriter">OpenTextWriter</a>; it writes incrementally and does not require one large JavaScript string containing the entire file.</p>
+<p>Relative filesystem paths are resolved as described in <a href="utils.html#ReadTextFile">ReadTextFile</a>.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -3250,6 +3389,7 @@ utils.WriteBinaryFile(<span class="tok-string">&quot;D:\\Field.bin&quot;</span>,
             <h3>Examples</h3>
             <div class="example-caption">Default UTF-8 with BOM</div><pre class="example"><code>utils.WriteTextFile(<span class="tok-string">&quot;z:\\1.txt&quot;</span>, <span class="tok-string">&quot;test&quot;</span>);</code></pre><div class="example-caption">UTF-8 without BOM</div><pre class="example"><code>utils.WriteTextFile(<span class="tok-string">&quot;z:\\2.txt&quot;</span>, <span class="tok-string">&quot;test&quot;</span>, <span class="tok-literal">false</span>);</code></pre><div class="example-caption">UTF-16LE with BOM</div><pre class="example"><code>utils.WriteTextFile(<span class="tok-string">&quot;z:\\3.txt&quot;</span>, <span class="tok-string">&quot;test&quot;</span>, <span class="tok-literal">true</span>, <span class="tok-number">1200</span>);</code></pre>
         </section>
+        
         
     </article></main>
     <script src="assets/search-data.js"></script><script src="assets/app.js"></script>

@@ -39,6 +39,9 @@
     </div><div class="nav-page-tree" data-nav-root="utils">
         <a class="nav-link nav-page-link" href="utils.html">utils</a>
         <div class="nav-page-members" data-nav-members hidden></div>
+    </div><div class="nav-page-tree" data-nav-root="vis">
+        <a class="nav-link nav-page-link" href="vis.html">vis</a>
+        <div class="nav-page-members" data-nav-members hidden></div>
     </div><div class="nav-page-tree" data-nav-root="window">
         <a class="nav-link nav-page-link" href="window.html">window</a>
         <div class="nav-page-members" data-nav-members hidden></div>
@@ -195,6 +198,9 @@
     </div><div class="nav-page-tree" data-nav-root="ThemeManager">
         <a class="nav-link nav-page-link" href="ThemeManager.html">ThemeManager</a>
         <div class="nav-page-members" data-nav-members hidden></div>
+    </div><div class="nav-page-tree" data-nav-root="Visualization">
+        <a class="nav-link nav-page-link" href="Visualization.html">Visualization</a>
+        <div class="nav-page-members" data-nav-members hidden></div>
     </div><div class="nav-page-tree" data-nav-root="Worker">
         <a class="nav-link nav-page-link" href="Worker.html">Worker</a>
         <div class="nav-page-members" data-nav-members hidden></div>
@@ -219,7 +225,7 @@
     </div><div class="nav-page-tree" data-nav-root="module:Matrix">
         <a class="nav-link nav-page-link" href="module-Matrix.html">Matrix</a>
         <div class="nav-page-members" data-nav-members hidden></div>
-    </div><a class="nav-link" href="module-TitleFormatting.html">TitleFormatting</a><a class="nav-link" href="module-WebAssembly.html">WebAssembly</a></div>
+    </div><a class="nav-link" href="module-TitleFormatting.html">TitleFormatting</a><a class="nav-link" href="module-Visualizations.html">Visualizations</a><a class="nav-link" href="module-WebAssembly.html">WebAssembly</a></div>
             <div class="nav-group"><div class="nav-title">Tools</div><a class="nav-link " href="audit.html">Documentation audit</a></div>
         </nav></aside>
     <main class="content">
@@ -231,11 +237,15 @@
                 <div class="eyebrow"><span class="kind kind-class">class</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#D2DGraphics">D2DGraphics</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:698</div>
+            <div class="source-location">jsdoc/objects/d2d.js:696</div>
         </header>
         
         
-        <div class="description"><p>Typically used inside <a href="module-Callbacks.html#on_paint">on_paint</a>.<br> Use on_paint(dgr) for D2DGraphics members hints in auto-completion list.<br> Note: there are many different ways to get colours: window.GetColourDUI/window.GetColourCUI, RGB function from Helpers.js, utils.ColourPicker and etc.</p></div>
+        <div class="description"><p>Typically used inside <a href="module-Callbacks.html#on_paint">on_paint</a>.<br> Use on_paint(dgr) for <a href="D2DGraphics.html#D2DGraphics">D2DGraphics</a> members hints in auto-completion list.<br></p>
+<div class="doc-note warning"><b>Direct2D 1.1 or later is required.</b><br>
+Minimum OS requirements: Windows 8+ or Windows 7 Service Pack 1 with the Platform Update for Windows 7 installed.<br></div>
+<p>Note: there are many different ways to get colours: <a href="window.html#GetColourDUI">window.GetColourDUI</a>/<a href="window.html#GetColourCUI">window.GetColourCUI</a>, RGB function from Helpers.js, <a href="utils.html#ColourPicker">utils.ColourPicker</a> and etc.</p></div>
+        
         
         
         
@@ -252,7 +262,7 @@
                 <div class="eyebrow"><span class="kind kind-class">class</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span><span class="flag capability cloneable" title="Instances can be sent through postMessage() using structured clone.">CLONEABLE</span></div>
                 <h2><a class="anchor" href="#MeasureStringInfo">MeasureStringInfo</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1163</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1163</div>
         </header>
         
         
@@ -284,6 +294,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
 }</code></pre>
         </section>
         
+        
     </article>
 
     <article class="api-item" id="Chars" data-kind="property" data-name="chars">
@@ -292,11 +303,12 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-property">property</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span><span class="flag">readonly</span></div>
                 <h2><a class="anchor" href="#Chars">Chars</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1189</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1189</div>
         </header>
         <pre class="signature"><code>Chars: number</code></pre>
         
         <div class="description"></div>
+        
         
         
         
@@ -313,11 +325,12 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-property">property</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span><span class="flag">readonly</span></div>
                 <h2><a class="anchor" href="#Height">Height</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1196</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1196</div>
         </header>
         <pre class="signature"><code>Height: <a class="type-link" href="globals.html#float">float</a></code></pre>
         
         <div class="description"></div>
+        
         
         
         
@@ -334,11 +347,12 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-property">property</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span><span class="flag">readonly</span></div>
                 <h2><a class="anchor" href="#D2DGraphics.Height">Height</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1257</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1257</div>
         </header>
         <pre class="signature"><code>Height: number = 480</code></pre>
         
         <div class="description"><p>Currect height of device context surface.</p></div>
+        
         
         
         
@@ -355,11 +369,12 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-property">property</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span><span class="flag">readonly</span></div>
                 <h2><a class="anchor" href="#Lines">Lines</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1203</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1203</div>
         </header>
         <pre class="signature"><code>Lines: number</code></pre>
         
         <div class="description"></div>
+        
         
         
         
@@ -376,11 +391,12 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-property">property</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span><span class="flag">readonly</span></div>
                 <h2><a class="anchor" href="#Width">Width</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1224</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1224</div>
         </header>
         <pre class="signature"><code>Width: <a class="type-link" href="globals.html#float">float</a></code></pre>
         
         <div class="description"></div>
+        
         
         
         
@@ -397,11 +413,12 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-property">property</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span><span class="flag">readonly</span></div>
                 <h2><a class="anchor" href="#D2DGraphics.Width">Width</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1250</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1250</div>
         </header>
         <pre class="signature"><code>Width: number = 640</code></pre>
         
         <div class="description"><p>Currect width of device context surface.</p></div>
+        
         
         
         
@@ -418,11 +435,12 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-property">property</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span><span class="flag">readonly</span></div>
                 <h2><a class="anchor" href="#X">X</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1210</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1210</div>
         </header>
         <pre class="signature"><code>X: <a class="type-link" href="globals.html#float">float</a></code></pre>
         
         <div class="description"></div>
+        
         
         
         
@@ -439,11 +457,12 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-property">property</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span><span class="flag">readonly</span></div>
                 <h2><a class="anchor" href="#Y">Y</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1217</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1217</div>
         </header>
         <pre class="signature"><code>Y: <a class="type-link" href="globals.html#float">float</a></code></pre>
         
         <div class="description"></div>
+        
         
         
         
@@ -460,7 +479,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#AlphaBlend">AlphaBlend</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:962</div>
+            <div class="source-location">jsdoc/objects/d2d.js:962</div>
         </header>
         <pre class="signature"><code>AlphaBlend(img, dstX, dstY, dstW, dstH, srcX, srcY, srcW, srcH, alpha)</code></pre>
         
@@ -480,6 +499,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
     </article>
 
     <article class="api-item" id="ApplyTransform" data-kind="method" data-name="applytransform">
@@ -488,11 +508,11 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#ApplyTransform">ApplyTransform</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1153</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1153</div>
         </header>
         <pre class="signature"><code>ApplyTransform(matrix)</code></pre>
         
-        <div class="description"><p>Applies specified transformation matrix of 3x2 size to the current D2DGraphics matrix.<br> Matrix3x2 helper class from the component/docs/Matrix.js will be useful</p></div>
+        <div class="description"><p>Applies specified transformation matrix of 3x2 size to the current <a href="D2DGraphics.html#D2DGraphics">D2DGraphics</a> matrix.<br> Matrix3x2 helper class from the component/docs/Matrix.js will be useful</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -501,6 +521,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <tbody><tr><td><code>matrix</code></td><td><code>Float32Array</code></td><td><p>Array that presents 3x2 matrix for transformation (length = 6)</p></td></tr></tbody>
             </table></div>
         </section>
+        
         
         
         
@@ -520,7 +541,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#CalcTextHeight">CalcTextHeight</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:711</div>
+            <div class="source-location">jsdoc/objects/d2d.js:711</div>
         </header>
         <pre class="signature"><code>CalcTextHeight(str, font)</code></pre>
         
@@ -544,6 +565,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
     </article>
 
     <article class="api-item" id="CalcTextWidth" data-kind="method" data-name="calctextwidth">
@@ -552,7 +574,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#CalcTextWidth">CalcTextWidth</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:722</div>
+            <div class="source-location">jsdoc/objects/d2d.js:722</div>
         </header>
         <pre class="signature"><code>CalcTextWidth(str, font, use_exact)</code></pre>
         
@@ -577,6 +599,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
     </article>
 
     <article class="api-item" id="DrawEffect" data-kind="method" data-name="draweffect">
@@ -585,7 +608,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#DrawEffect">DrawEffect</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:737</div>
+            <div class="source-location">jsdoc/objects/d2d.js:737</div>
         </header>
         <pre class="signature"><code>DrawEffect(effect, dstX, dstY, srcX, srcY, srcW, srcH, compositionMode)</code></pre>
         
@@ -605,6 +628,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
     </article>
 
     <article class="api-item" id="DrawEllipse" data-kind="method" data-name="drawellipse">
@@ -613,7 +637,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#DrawEllipse">DrawEllipse</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:750</div>
+            <div class="source-location">jsdoc/objects/d2d.js:750</div>
         </header>
         <pre class="signature"><code>DrawEllipse(x, y, w, h, line_width, colour_or_brush, strokeStyle)</code></pre>
         
@@ -633,6 +657,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
         <section class="member-section">
             <h3>Example source</h3>
             <div class="source-links"><a class="source-link" href="source-samples-d2d-StrokeStyle.js.html"><span>samples/d2d/StrokeStyle.js</span><small>open source</small></a></div>
@@ -645,7 +670,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#DrawImage">DrawImage</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:763</div>
+            <div class="source-location">jsdoc/objects/d2d.js:763</div>
         </header>
         <pre class="signature"><code>DrawImage(img, dstX, dstY, dstW, dstH, srcX, srcY, srcW, srcH, angle, alpha)</code></pre>
         
@@ -665,6 +690,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
     </article>
 
     <article class="api-item" id="DrawLine" data-kind="method" data-name="drawline">
@@ -673,7 +699,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#DrawLine">DrawLine</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:795</div>
+            <div class="source-location">jsdoc/objects/d2d.js:795</div>
         </header>
         <pre class="signature"><code>DrawLine(x1, y1, x2, y2, line_width, colour_or_brush, strokeStyle, startCap, endCap)</code></pre>
         
@@ -683,9 +709,10 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
             <h3>Parameters</h3>
             <div class="table-wrap"><table class="params-table">
                 <thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead>
-                <tbody><tr><td><code>x1</code></td><td><code>number</code></td><td></td></tr><tr><td><code>y1</code></td><td><code>number</code></td><td></td></tr><tr><td><code>x2</code></td><td><code>number</code></td><td></td></tr><tr><td><code>y2</code></td><td><code>number</code></td><td></td></tr><tr><td><code>line_width</code></td><td><code>number</code></td><td></td></tr><tr><td><code>colour_or_brush</code></td><td><code>*</code></td><td><p>colour ARGB or <a href="D2DBrush.html#D2DBrush">D2DBrush</a> object</p></td></tr><tr><td><code>strokeStyle = DashStyle.Solid</code><span class="mini-flag">optional</span></td><td><code>(<a class="type-link" href="module-Flags.html#DashStyle">DashStyle</a>|<a class="type-link" href="D2DStrokeStyle.html#D2DStrokeStyle">D2DStrokeStyle</a>)</code></td><td><p><a href="module-Flags.html#DashStyle">DashStyle</a> shorthand or reusable <a href="D2DStrokeStyle.html#D2DStrokeStyle">D2DStrokeStyle</a></p></td></tr><tr><td><code>startCap = CapStyle.Flat</code><span class="mini-flag">optional</span></td><td><code><a class="type-link" href="module-Flags.html#CapStyle">CapStyle</a></code></td><td><p>Legacy start cap used only when strokeStyle is a DashStyle value. A D2DStrokeStyle carries its own caps.</p></td></tr><tr><td><code>endCap = CapStyle.Flat</code><span class="mini-flag">optional</span></td><td><code><a class="type-link" href="module-Flags.html#CapStyle">CapStyle</a></code></td><td><p>Legacy end cap used only when strokeStyle is a DashStyle value. A D2DStrokeStyle carries its own caps.</p></td></tr></tbody>
+                <tbody><tr><td><code>x1</code></td><td><code>number</code></td><td></td></tr><tr><td><code>y1</code></td><td><code>number</code></td><td></td></tr><tr><td><code>x2</code></td><td><code>number</code></td><td></td></tr><tr><td><code>y2</code></td><td><code>number</code></td><td></td></tr><tr><td><code>line_width</code></td><td><code>number</code></td><td></td></tr><tr><td><code>colour_or_brush</code></td><td><code>*</code></td><td><p>colour ARGB or <a href="D2DBrush.html#D2DBrush">D2DBrush</a> object</p></td></tr><tr><td><code>strokeStyle = DashStyle.Solid</code><span class="mini-flag">optional</span></td><td><code>(<a class="type-link" href="module-Flags.html#DashStyle">DashStyle</a>|<a class="type-link" href="D2DStrokeStyle.html#D2DStrokeStyle">D2DStrokeStyle</a>)</code></td><td><p><a href="module-Flags.html#DashStyle">DashStyle</a> shorthand or reusable <a href="D2DStrokeStyle.html#D2DStrokeStyle">D2DStrokeStyle</a></p></td></tr><tr><td><code>startCap = CapStyle.Flat</code><span class="mini-flag">optional</span></td><td><code><a class="type-link" href="module-Flags.html#CapStyle">CapStyle</a></code></td><td><p>Legacy start cap used only when strokeStyle is a <a href="module-Flags.html#DashStyle">DashStyle</a> value. A <a href="D2DStrokeStyle.html#D2DStrokeStyle">D2DStrokeStyle</a> carries its own caps.</p></td></tr><tr><td><code>endCap = CapStyle.Flat</code><span class="mini-flag">optional</span></td><td><code><a class="type-link" href="module-Flags.html#CapStyle">CapStyle</a></code></td><td><p>Legacy end cap used only when strokeStyle is a <a href="module-Flags.html#DashStyle">DashStyle</a> value. A <a href="D2DStrokeStyle.html#D2DStrokeStyle">D2DStrokeStyle</a> carries its own caps.</p></td></tr></tbody>
             </table></div>
         </section>
+        
         
         
         
@@ -705,7 +732,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#DrawLines">DrawLines</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:810</div>
+            <div class="source-location">jsdoc/objects/d2d.js:810</div>
         </header>
         <pre class="signature"><code>DrawLines(colour_or_brush, line_width, points, strokeStyle)</code></pre>
         
@@ -725,6 +752,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
         <section class="member-section">
             <h3>Example source</h3>
             <div class="source-links"><a class="source-link" href="source-samples-d2d-StrokeStyle.js.html"><span>samples/d2d/StrokeStyle.js</span><small>open source</small></a></div>
@@ -737,7 +765,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#DrawPolygon">DrawPolygon</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:822</div>
+            <div class="source-location">jsdoc/objects/d2d.js:822</div>
         </header>
         <pre class="signature"><code>DrawPolygon(colour_or_brush, line_width, points, strokeStyle)</code></pre>
         
@@ -757,6 +785,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
         <section class="member-section">
             <h3>Example source</h3>
             <div class="source-links"><a class="source-link" href="source-samples-d2d-StrokeStyle.js.html"><span>samples/d2d/StrokeStyle.js</span><small>open source</small></a></div>
@@ -769,7 +798,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#DrawRect">DrawRect</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:849</div>
+            <div class="source-location">jsdoc/objects/d2d.js:849</div>
         </header>
         <pre class="signature"><code>DrawRect(x, y, w, h, line_width, colour_or_brush, strokeStyle)</code></pre>
         
@@ -789,6 +818,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
         <section class="member-section">
             <h3>Example source</h3>
             <div class="source-links"><a class="source-link" href="source-samples-d2d-StrokeStyle.js.html"><span>samples/d2d/StrokeStyle.js</span><small>open source</small></a></div>
@@ -801,7 +831,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#DrawRoundRect">DrawRoundRect</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:862</div>
+            <div class="source-location">jsdoc/objects/d2d.js:862</div>
         </header>
         <pre class="signature"><code>DrawRoundRect(x, y, w, h, arc_width, arc_height, line_width, colour_or_brush, strokeStyle)</code></pre>
         
@@ -821,6 +851,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
         <section class="member-section">
             <h3>Example source</h3>
             <div class="source-links"><a class="source-link" href="source-samples-d2d-StrokeStyle.js.html"><span>samples/d2d/StrokeStyle.js</span><small>open source</small></a></div>
@@ -833,7 +864,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#DrawString">DrawString</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:834</div>
+            <div class="source-location">jsdoc/objects/d2d.js:834</div>
         </header>
         <pre class="signature"><code>DrawString(str, font, colour_or_brush, x, y, w, h, flags)</code></pre>
         
@@ -853,6 +884,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
     </article>
 
     <article class="api-item" id="DrawStrokedText" data-kind="method" data-name="drawstrokedtext">
@@ -861,7 +893,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#DrawStrokedText">DrawStrokedText</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1019</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1019</div>
         </header>
         <pre class="signature"><code>DrawStrokedText(str, font, strokeColor, strokeWidth, fillColor, x, y, w, h)</code></pre>
         
@@ -881,6 +913,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
     </article>
 
     <article class="api-item" id="DrawText" data-kind="method" data-name="drawtext">
@@ -889,11 +922,11 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#DrawText">DrawText</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:994</div>
+            <div class="source-location">jsdoc/objects/d2d.js:994</div>
         </header>
         <pre class="signature"><code>DrawText(str, font, colour_or_brush, x, y, w, h, format)</code></pre>
         
-        <div class="description"><p>Provides faster and better rendering than <a href="D2DGraphics.html#DrawString">DrawString</a>.<br> <br> Do not use this to draw text on transparent background or with D2DGraphics other than the one passed in <a href="module-Callbacks.html#on_paint">on_paint</a> callback: this will result in visual artifacts caused by ClearType hinting.<br> Use <a href="D2DGraphics.html#DrawString">DrawString</a> instead in such cases.<br> <br> To calculate text dimensions use <a href="D2DGraphics.html#CalcTextHeight">CalcTextHeight</a>, <a href="D2DGraphics.html#CalcTextWidth">CalcTextWidth</a>.<br> <br> Note: uses special rules for <b>&</b> character by default, which consumes the <b>&</b> and causes the next character to be underscored. This behaviour can be changed (or disabled) via <b>format</b> parameter.</p></div>
+        <div class="description"><p>Provides faster and better rendering than <a href="D2DGraphics.html#DrawString">DrawString</a>.<br> <br> Do not use this to draw text on transparent background or with <a href="D2DGraphics.html#D2DGraphics">D2DGraphics</a> other than the one passed in <a href="module-Callbacks.html#on_paint">on_paint</a> callback: this will result in visual artifacts caused by ClearType hinting.<br> Use <a href="D2DGraphics.html#DrawString">DrawString</a> instead in such cases.<br> <br> To calculate text dimensions use <a href="D2DGraphics.html#CalcTextHeight">CalcTextHeight</a>, <a href="D2DGraphics.html#CalcTextWidth">CalcTextWidth</a>.<br> <br> Note: uses special rules for <b>&</b> character by default, which consumes the <b>&</b> and causes the next character to be underscored. This behaviour can be changed (or disabled) via <b>format</b> parameter.</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -909,6 +942,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
     </article>
 
     <article class="api-item" id="EstimateLineWrap" data-kind="method" data-name="estimatelinewrap">
@@ -917,7 +951,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#EstimateLineWrap">EstimateLineWrap</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:877</div>
+            <div class="source-location">jsdoc/objects/d2d.js:877</div>
         </header>
         <pre class="signature"><code>EstimateLineWrap(str, font, max_width)</code></pre>
         
@@ -941,6 +975,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
     </article>
 
     <article class="api-item" id="FillEllipse" data-kind="method" data-name="fillellipse">
@@ -949,7 +984,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#FillEllipse">FillEllipse</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:894</div>
+            <div class="source-location">jsdoc/objects/d2d.js:894</div>
         </header>
         <pre class="signature"><code>FillEllipse(x, y, w, h, colour_or_brush)</code></pre>
         
@@ -969,6 +1004,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
     </article>
 
     <article class="api-item" id="FillGradRect" data-kind="method" data-name="fillgradrect">
@@ -977,7 +1013,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#FillGradRect">FillGradRect</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:904</div>
+            <div class="source-location">jsdoc/objects/d2d.js:904</div>
         </header>
         <pre class="signature"><code>FillGradRect(x, y, w, h, angle, colour1, colour2, focus)</code></pre>
         
@@ -997,6 +1033,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
     </article>
 
     <article class="api-item" id="FillGradRectV2" data-kind="method" data-name="fillgradrectv2">
@@ -1005,7 +1042,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#FillGradRectV2">FillGradRectV2</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:917</div>
+            <div class="source-location">jsdoc/objects/d2d.js:917</div>
         </header>
         <pre class="signature"><code>FillGradRectV2(x, y, w, h, angle, stops)</code></pre>
         
@@ -1029,6 +1066,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
             <pre class="example"><code>dgr.FillGradRectV2(<span class="tok-number">10</span>, <span class="tok-number">10</span>, <span class="tok-number">200</span>, <span class="tok-number">100</span>, <span class="tok-number">0</span>, [<span class="tok-number">0.0</span>, <span class="tok-number">0xFF0000FF</span>, <span class="tok-number">0.5</span>, <span class="tok-number">0xFFFF0000</span>, <span class="tok-number">1.0</span>, <span class="tok-number">0xFF000000</span>]);</code></pre>
         </section>
         
+        
     </article>
 
     <article class="api-item" id="FillPolygon" data-kind="method" data-name="fillpolygon">
@@ -1037,7 +1075,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#FillPolygon">FillPolygon</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:932</div>
+            <div class="source-location">jsdoc/objects/d2d.js:932</div>
         </header>
         <pre class="signature"><code>FillPolygon(colour_or_brush, fillmode, points)</code></pre>
         
@@ -1057,6 +1095,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
     </article>
 
     <article class="api-item" id="FillRoundRect" data-kind="method" data-name="fillroundrect">
@@ -1065,7 +1104,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#FillRoundRect">FillRoundRect</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:940</div>
+            <div class="source-location">jsdoc/objects/d2d.js:940</div>
         </header>
         <pre class="signature"><code>FillRoundRect(x, y, w, h, arc_width, arc_height, colour_or_brush)</code></pre>
         
@@ -1085,6 +1124,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
     </article>
 
     <article class="api-item" id="FillSolidRect" data-kind="method" data-name="fillsolidrect">
@@ -1093,7 +1133,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#FillSolidRect">FillSolidRect</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:952</div>
+            <div class="source-location">jsdoc/objects/d2d.js:952</div>
         </header>
         <pre class="signature"><code>FillSolidRect(x, y, w, h, colour_or_brush)</code></pre>
         
@@ -1113,6 +1153,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
     </article>
 
     <article class="api-item" id="GdiAlphaBlend" data-kind="method" data-name="gdialphablend">
@@ -1121,7 +1162,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#GdiAlphaBlend">GdiAlphaBlend</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:977</div>
+            <div class="source-location">jsdoc/objects/d2d.js:977</div>
         </header>
         <pre class="signature"><code>GdiAlphaBlend(img, dstX, dstY, dstW, dstH, srcX, srcY, srcW, srcH, alpha)</code></pre>
         
@@ -1141,6 +1182,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
     </article>
 
     <article class="api-item" id="GdiDrawBitmap" data-kind="method" data-name="gdidrawbitmap">
@@ -1149,7 +1191,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#GdiDrawBitmap">GdiDrawBitmap</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:779</div>
+            <div class="source-location">jsdoc/objects/d2d.js:779</div>
         </header>
         <pre class="signature"><code>GdiDrawBitmap(img, dstX, dstY, dstW, dstH, srcX, srcY, srcW, srcH)</code></pre>
         
@@ -1169,6 +1211,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
     </article>
 
     <article class="api-item" id="GetTransform" data-kind="method" data-name="gettransform">
@@ -1177,11 +1220,11 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#GetTransform">GetTransform</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1127</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1127</div>
         </header>
         <pre class="signature"><code>GetTransform()</code></pre>
         
-        <div class="description"><p>Gets D2DGraphics current transformation matrix of 3x2 size (Float32Array(6))<br> Matrix3x2 helper class from the component/docs/Matrix.js will be useful</p></div>
+        <div class="description"><p>Gets <a href="D2DGraphics.html#D2DGraphics">D2DGraphics</a> current transformation matrix of 3x2 size (Float32Array(6))<br> Matrix3x2 helper class from the component/docs/Matrix.js will be useful</p></div>
         
         
         
@@ -1190,6 +1233,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
             <h3>Returns</h3>
             <div><code>Float32Array</code></div>
         </section>
+        
         
         
         
@@ -1206,7 +1250,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#MeasureString">MeasureString</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1033</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1033</div>
         </header>
         <pre class="signature"><code>MeasureString(str, font, x, y, w, h, flags)</code></pre>
         
@@ -1230,6 +1274,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
     </article>
 
     <article class="api-item" id="PopClip" data-kind="method" data-name="popclip">
@@ -1238,11 +1283,12 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#PopClip">PopClip</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1062</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1062</div>
         </header>
         <pre class="signature"><code>PopClip()</code></pre>
         
         <div class="description"><p>Restores the clipping region that was active before the matching <a href="D2DGraphics.html#PushClip">PushClip</a> call.<br> Does nothing if the clip stack is empty.<br> The current transform and other graphics state are not affected.</p></div>
+        
         
         
         
@@ -1259,11 +1305,12 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#PopTransform">PopTransform</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1121</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1121</div>
         </header>
         <pre class="signature"><code>PopTransform()</code></pre>
         
-        <div class="description"><p>Restores D2DGraphics matrix from internal stack pushed previously by <a href="D2DGraphics.html#PushTransform">PushTransform</a>.</p></div>
+        <div class="description"><p>Restores <a href="D2DGraphics.html#D2DGraphics">D2DGraphics</a> matrix from internal stack pushed previously by <a href="D2DGraphics.html#PushTransform">PushTransform</a>.</p></div>
+        
         
         
         
@@ -1280,7 +1327,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#PushClip">PushClip</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1048</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1048</div>
         </header>
         <pre class="signature"><code>PushClip(x, y, width, height)</code></pre>
         
@@ -1300,6 +1347,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
     </article>
 
     <article class="api-item" id="PushTransform" data-kind="method" data-name="pushtransform">
@@ -1308,11 +1356,12 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#PushTransform">PushTransform</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1115</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1115</div>
         </header>
         <pre class="signature"><code>PushTransform()</code></pre>
         
-        <div class="description"><p>Saves current D2DGraphics matrix in internal stack. To restore the matrix use <a href="D2DGraphics.html#PopTransform">PopTransform</a>.</p></div>
+        <div class="description"><p>Saves current <a href="D2DGraphics.html#D2DGraphics">D2DGraphics</a> matrix in internal stack. To restore the matrix use <a href="D2DGraphics.html#PopTransform">PopTransform</a>.</p></div>
+        
         
         
         
@@ -1329,11 +1378,12 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#ResetTransform">ResetTransform</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1147</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1147</div>
         </header>
         <pre class="signature"><code>ResetTransform()</code></pre>
         
-        <div class="description"><p>Resets current D2DGraphics matrix to original identity matrix.</p></div>
+        <div class="description"><p>Resets current <a href="D2DGraphics.html#D2DGraphics">D2DGraphics</a> matrix to original identity matrix.</p></div>
+        
         
         
         
@@ -1350,11 +1400,11 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#Rotate">Rotate</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1080</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1080</div>
         </header>
         <pre class="signature"><code>Rotate(angle, cx, cy)</code></pre>
         
-        <div class="description"><p>Applies rotation matrix to the current D2DGraphics matrix.<br> For more information see <a href="https://learn.microsoft.com/en-us/windows/win32/api/d2d1helper/nf-d2d1helper-matrix3x2f-rotation" target="_blank" rel="noreferrer">https://learn.microsoft.com/en-us/windows/win32/api/d2d1helper/nf-d2d1helper-matrix3x2f-rotation</a></p></div>
+        <div class="description"><p>Applies rotation matrix to the current <a href="D2DGraphics.html#D2DGraphics">D2DGraphics</a> matrix.<br> For more information see <a href="https://learn.microsoft.com/en-us/windows/win32/api/d2d1helper/nf-d2d1helper-matrix3x2f-rotation" target="_blank" rel="noreferrer">https://learn.microsoft.com/en-us/windows/win32/api/d2d1helper/nf-d2d1helper-matrix3x2f-rotation</a></p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -1370,6 +1420,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
     </article>
 
     <article class="api-item" id="Scale" data-kind="method" data-name="scale">
@@ -1378,11 +1429,11 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#Scale">Scale</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1091</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1091</div>
         </header>
         <pre class="signature"><code>Scale(sz, sy, cx, cy)</code></pre>
         
-        <div class="description"><p>Applies scale matrix to the current D2DGraphics matrix.<br> For more information see <a href="https://learn.microsoft.com/en-us/windows/win32/api/d2d1helper/nf-d2d1helper-matrix3x2f-scale(d2d1_size_f_d2d1_point_2f)" target="_blank" rel="noreferrer">https://learn.microsoft.com/en-us/windows/win32/api/d2d1helper/nf-d2d1helper-matrix3x2f-scale(d2d1_size_f_d2d1_point_2f)</a></p></div>
+        <div class="description"><p>Applies scale matrix to the current <a href="D2DGraphics.html#D2DGraphics">D2DGraphics</a> matrix.<br> For more information see <a href="https://learn.microsoft.com/en-us/windows/win32/api/d2d1helper/nf-d2d1helper-matrix3x2f-scale(d2d1_size_f_d2d1_point_2f)" target="_blank" rel="noreferrer">https://learn.microsoft.com/en-us/windows/win32/api/d2d1helper/nf-d2d1helper-matrix3x2f-scale(d2d1_size_f_d2d1_point_2f)</a></p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -1398,6 +1449,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
     </article>
 
     <article class="api-item" id="SetInterpolationMode" data-kind="method" data-name="setinterpolationmode">
@@ -1406,7 +1458,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#SetInterpolationMode">SetInterpolationMode</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1232</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1232</div>
         </header>
         <pre class="signature"><code>SetInterpolationMode(mode)</code></pre>
         
@@ -1426,6 +1478,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
     </article>
 
     <article class="api-item" id="SetSmoothingMode" data-kind="method" data-name="setsmoothingmode">
@@ -1434,7 +1487,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#SetSmoothingMode">SetSmoothingMode</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1238</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1238</div>
         </header>
         <pre class="signature"><code>SetSmoothingMode(mode)</code></pre>
         
@@ -1454,6 +1507,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
     </article>
 
     <article class="api-item" id="SetTextRenderingHint" data-kind="method" data-name="settextrenderinghint">
@@ -1462,7 +1516,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#SetTextRenderingHint">SetTextRenderingHint</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1244</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1244</div>
         </header>
         <pre class="signature"><code>SetTextRenderingHint(mode)</code></pre>
         
@@ -1482,6 +1536,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
     </article>
 
     <article class="api-item" id="SetTransform" data-kind="method" data-name="settransform">
@@ -1490,11 +1545,11 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#SetTransform">SetTransform</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1137</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1137</div>
         </header>
         <pre class="signature"><code>SetTransform(matrix)</code></pre>
         
-        <div class="description"><p>Replaces the current D2DGraphics matrix with specified transformation matrix of 3x2 size.<br> Matrix3x2 helper class from the component/docs/Matrix.js will be useful</p></div>
+        <div class="description"><p>Replaces the current <a href="D2DGraphics.html#D2DGraphics">D2DGraphics</a> matrix with specified transformation matrix of 3x2 size.<br> Matrix3x2 helper class from the component/docs/Matrix.js will be useful</p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -1503,6 +1558,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <tbody><tr><td><code>matrix</code></td><td><code>Float32Array</code></td><td><p>Array that presents 3x2 matrix for transformation (length = 6)</p></td></tr></tbody>
             </table></div>
         </section>
+        
         
         
         
@@ -1522,11 +1578,11 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#Skew">Skew</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1103</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1103</div>
         </header>
         <pre class="signature"><code>Skew(angleX, angleY, cx, cy)</code></pre>
         
-        <div class="description"><p>Applies skew matrix to the current D2DGraphics matrix.<br> For more information see <a href="https://learn.microsoft.com/en-us/windows/win32/api/d2d1helper/nf-d2d1helper-matrix3x2f-skew" target="_blank" rel="noreferrer">https://learn.microsoft.com/en-us/windows/win32/api/d2d1helper/nf-d2d1helper-matrix3x2f-skew</a></p></div>
+        <div class="description"><p>Applies skew matrix to the current <a href="D2DGraphics.html#D2DGraphics">D2DGraphics</a> matrix.<br> For more information see <a href="https://learn.microsoft.com/en-us/windows/win32/api/d2d1helper/nf-d2d1helper-matrix3x2f-skew" target="_blank" rel="noreferrer">https://learn.microsoft.com/en-us/windows/win32/api/d2d1helper/nf-d2d1helper-matrix3x2f-skew</a></p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -1542,6 +1598,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
         
         
         
+        
     </article>
 
     <article class="api-item" id="Translate" data-kind="method" data-name="translate">
@@ -1550,11 +1607,11 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <div class="eyebrow"><span class="kind kind-method">method</span><span class="flag capability worker" title="Available inside a Worker.">WORKER</span></div>
                 <h2><a class="anchor" href="#Translate">Translate</a></h2>
             </div>
-            <div class="source-location">js/d2d.js:1070</div>
+            <div class="source-location">jsdoc/objects/d2d.js:1070</div>
         </header>
         <pre class="signature"><code>Translate(dx, dy)</code></pre>
         
-        <div class="description"><p>Applies translation matrix to the current D2DGraphics matrix.<br> For more information see <a href="https://learn.microsoft.com/en-us/windows/win32/api/d2d1helper/nf-d2d1helper-matrix3x2f-translation(d2d1_size_f)" target="_blank" rel="noreferrer">https://learn.microsoft.com/en-us/windows/win32/api/d2d1helper/nf-d2d1helper-matrix3x2f-translation(d2d1_size_f)</a></p></div>
+        <div class="description"><p>Applies translation matrix to the current <a href="D2DGraphics.html#D2DGraphics">D2DGraphics</a> matrix.<br> For more information see <a href="https://learn.microsoft.com/en-us/windows/win32/api/d2d1helper/nf-d2d1helper-matrix3x2f-translation(d2d1_size_f)" target="_blank" rel="noreferrer">https://learn.microsoft.com/en-us/windows/win32/api/d2d1helper/nf-d2d1helper-matrix3x2f-translation(d2d1_size_f)</a></p></div>
         
         <section class="member-section">
             <h3>Parameters</h3>
@@ -1563,6 +1620,7 @@ include(<span class="tok-string">`${fb.ComponentPath}docs\\Helpers.js`</span>);
                 <tbody><tr><td><code>dx</code></td><td><code>number</code></td><td></td></tr><tr><td><code>dy</code></td><td><code>number</code></td><td></td></tr></tbody>
             </table></div>
         </section>
+        
         
         
         
